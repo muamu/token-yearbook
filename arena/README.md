@@ -22,7 +22,8 @@ node tools/serve.mjs --variant oneshot-model-b --port 4190  # oneshot-model-b（
 | [`MATRIX.md`](./MATRIX.md) | 量化对照矩阵：亮度/暗场/确定性/FPS/结构规模、提示词条款抽检、自检能力对照、生成协议元数据 |
 | [`evidence/runtime/`](./evidence/runtime/) | 机器可读原始数字：`<variant>-frames.json`（191 帧亮度）、`<variant>-determinism.json`（跨 seek / 同 T 连拍）、`<variant>-fps.json`、`structure.json`、`<variant>.json` |
 | [`evidence/contact/`](./evidence/contact/) | 16 个时间点三栏对照图 `pair-t*.jpg` + 三份单产物总览 `sheet-*.jpg` |
-| [`evidence/clips/`](./evidence/clips/) | `79.5–82.5s` 暗场窗口 3 秒连续视频（三份） |
+| [`evidence/showcase/`](./evidence/showcase/) | 最新脱敏数据实机渲染：`hero-iterative.jpg`（六章画廊）与 `compare-{blackhole,whale,clockwork,finale}.jpg`（三栏对比） |
+| [`evidence/clips/`](./evidence/clips/) | **新**：`whale-compare.mp4` / `whale-compare.gif`（`58.5–65.5s` 鲸鱼跃海三画面同步对比）及分案例高清短片 `*-whale-58.5-65.5.mp4`（保留原 `79.5–82.5s` 暗场证据供报告引用） |
 | [`evidence/logs/`](./evidence/logs/) | 生成协议与会话元数据（`PROTOCOL.md` / `PROTOCOL.json`） |
 
 > 报告与矩阵正文中的 `evidence/...` 路径均相对于本目录，可直接在本目录下打开对应文件。
