@@ -1,0 +1,185 @@
+[
+  {
+    "id": "s00",
+    "chapter": "prologue",
+    "start": 1.4,
+    "end": 5.8,
+    "zh": "一个人一年消耗的 AI 算力，画成短片是什么样？",
+    "en": "What if one person's AI year became a short film?",
+    "generic": {
+      "zh": "一个人一年消耗的 AI 算力，画成短片是什么样？",
+      "en": "What if one person's AI year became a short film?"
+    },
+    "ttsEn": "What if one person's AI year became a short film?",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s00.mp3"
+  },
+  {
+    "id": "s02",
+    "chapter": "prologue",
+    "start": 11.5,
+    "end": 14.65,
+    "zh": "破壁出发，去触碰这一年的轮廓。",
+    "en": "Break the wall and trace this year's shape.",
+    "generic": {
+      "zh": "破壁出发，去触碰这一年的轮廓。",
+      "en": "Break the wall and trace this year's shape."
+    },
+    "ttsEn": "Break the wall and trace this year's shape.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s02.mp3"
+  },
+  {
+    "id": "bh0",
+    "chapter": "blackhole",
+    "start": 18.6,
+    "end": 22.1,
+    "zh": "光在引力里弯曲，主力引擎正撕开暗瞳。",
+    "en": "Light bends in gravity as the core engine ignites.",
+    "generic": {
+      "zh": "光在引力里弯曲，主力引擎正撕开暗瞳。",
+      "en": "Light bends in gravity as the core engine ignites."
+    },
+    "ttsEn": "Light bends in gravity as the core engine ignites.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/bh0.mp3"
+  },
+  {
+    "id": "bh1",
+    "chapter": "blackhole",
+    "start": 22.6,
+    "end": 25.8,
+    "zh": "模型光谱交错，绕着引力源织成星环。",
+    "en": "Model spectra weave into luminous rings around gravity.",
+    "generic": {
+      "zh": "模型光谱交错，绕着引力源织成星环。",
+      "en": "Model spectra weave into luminous rings around gravity."
+    },
+    "ttsEn": "Model spectra weave into luminous rings around gravity.",
+    "status": "reuse",
+    "reuseFrom": "s04",
+    "zh_slot": "assets/audio/voice/zh/bh1.mp3"
+  },
+  {
+    "id": "s07",
+    "chapter": "galaxy",
+    "start": 30.8,
+    "end": 34.2,
+    "zh": "两座星系相遇，问题与灵感迎面碰撞。",
+    "en": "Two galaxies meet, where questions and ideas collide.",
+    "generic": {
+      "zh": "两座星系相遇，问题与灵感迎面碰撞。",
+      "en": "Two galaxies meet, where questions and ideas collide."
+    },
+    "ttsEn": "Two galaxies meet, where questions and ideas collide.",
+    "status": "reuse",
+    "reuseFrom": "s07",
+    "zh_slot": "assets/audio/voice/zh/s07.mp3"
+  },
+  {
+    "id": "gx1",
+    "chapter": "galaxy",
+    "start": 35.0,
+    "end": 38.2,
+    "zh": "穿过星门，把一个个念头锻造成作品。",
+    "en": "Step through portals; ideas forge into creations.",
+    "generic": {
+      "zh": "穿过星门，把一个个念头锻造成作品。",
+      "en": "Step through portals; ideas forge into creations."
+    },
+    "ttsEn": "Step through portals; ideas forge into creations.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/gx1.mp3"
+  },
+  {
+    "id": "s11",
+    "chapter": "ocean",
+    "start": 50.8,
+    "end": 53.1,
+    "zh": "踏浪而行，从未停步。",
+    "en": "Ride the swell, never stopping.",
+    "generic": {
+      "zh": "踏浪而行，从未停步。",
+      "en": "Ride the swell, never stopping."
+    },
+    "ttsEn": "Ride the swell, never stopping.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s11.mp3"
+  },
+  {
+    "id": "s13",
+    "chapter": "ocean",
+    "start": 55.0,
+    "end": 58.6,
+    "zh": "巨鲸浮现的那一天，整片海都在沸腾。",
+    "en": "The day the leviathan rises, the whole sea boils.",
+    "generic": {
+      "zh": "巨鲸浮现的那一天，整片海都在沸腾。",
+      "en": "The day the leviathan rises, the whole sea boils."
+    },
+    "ttsEn": "The day the leviathan rises, the whole sea boils.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s13.mp3"
+  },
+  {
+    "id": "s15",
+    "chapter": "clockwork",
+    "start": 67.5,
+    "end": 70.9,
+    "zh": "齿轮开始咬合，时间的形状浮现。",
+    "en": "Gears begin to mesh and the shape of time emerges.",
+    "generic": {
+      "zh": "齿轮开始咬合，时间的形状浮现。",
+      "en": "Gears begin to mesh and the shape of time emerges."
+    },
+    "ttsEn": "Gears begin to mesh and the shape of time emerges.",
+    "status": "reuse",
+    "reuseFrom": "s15",
+    "zh_slot": "assets/audio/voice/zh/s15.mp3"
+  },
+  {
+    "id": "s17",
+    "chapter": "clockwork",
+    "start": 72.8,
+    "end": 76.6,
+    "zh": "当世界沉睡，刻度正一颗颗燃到天明。",
+    "en": "While the world sleeps, each mark burns bright till dawn.",
+    "generic": {
+      "zh": "当世界沉睡，刻度正一颗颗燃到天明。",
+      "en": "While the world sleeps, each mark burns bright till dawn."
+    },
+    "ttsEn": "While the world sleeps, each mark burns bright till dawn.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s17.mp3"
+  },
+  {
+    "id": "s18",
+    "chapter": "agi",
+    "start": 79.8,
+    "end": 83.2,
+    "zh": "穿过超维光网，硅基纪元已在前方展开。",
+    "en": "Through the hyper-web, the silicon era unfolds ahead.",
+    "generic": {
+      "zh": "穿过超维光网，硅基纪元已在前方展开。",
+      "en": "Through the hyper-web, the silicon era unfolds ahead."
+    },
+    "ttsEn": "Through the hyper-web, the silicon era unfolds ahead.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s18.mp3"
+  },
+  {
+    "id": "s19",
+    "chapter": "agi",
+    "start": 85.2,
+    "end": 88.8,
+    "zh": "黎明立起纪念碑，账单与星图留存此年。",
+    "en": "Dawn lights the monument; ledger and star map remain.",
+    "generic": {
+      "zh": "黎明立起纪念碑，账单与星图留存此年。",
+      "en": "Dawn lights the monument; ledger and star map remain."
+    },
+    "ttsEn": "Dawn lights the monument; ledger and star map remain.",
+    "status": "new",
+    "zh_slot": "assets/audio/voice/zh/s19.mp3"
+  }
+]

@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#02050d}
+#probe-stage{position:relative;width:1920px;height:1080px;overflow:hidden;--ui-scale:1}
+#probe-canvas{position:absolute;inset:0;width:1920px;height:1080px;display:block}
+#probe-overlay{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;overflow:hidden}
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+</head><body>
+<div id="probe-stage"><canvas id="probe-canvas" width="1920" height="1080"></canvas><div id="probe-overlay"></div></div>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { createGlowTexture } from '../src/shared/visual-kit.js';
+import { formatToken, formatInt } from '../src/core/i18n.js';
+import { biStackHTML } from '../src/shared/typo.js';
+
+const stageEl = document.getElementById('probe-stage');
+const overlay = document.getElementById('probe-overlay');
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('probe-canvas'), antialias: false, preserveDrawingBuffer: true, alpha: false });
+renderer.setPixelRatio(1);
+renderer.setSize(1920, 1080, false);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.autoClear = true;
+const pmrem = new THREE.PMREMGenerator(renderer);
+const envMap = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+pmrem.dispose();
+const glowTexture = createGlowTexture(128);
+const tmpV = new THREE.Vector3(), tmpV2 = new THREE.Vector3();
+
+function projectToStage(vec3, camera) {
+  camera.updateMatrixWorld();
+  tmpV2.copy(vec3).applyMatrix4(camera.matrixWorldInverse);
+  const inFront = tmpV2.z < -0.05;
+  tmpV.copy(vec3).project(camera);
+  return { x: (tmpV.x * 0.5 + 0.5) * 1920, y: (-tmpV.y * 0.5 + 0.5) * 1080, visible: inFront && tmpV.z <= 1, behind: !inFront };
+}
+
+let current = null;
+window.__probeErrors = [];
+window.__probeSfx = [];
+
+window.mountScene = async (file, data, lang) => {
+  if (current) { try { current.dispose?.(); } catch (e) {} current = null; }
+  overlay.innerHTML = '';
+  const mod = await import(file);
+  const ctx = {
+    THREE, renderer, width: 1920, height: 1080, lang,
+    data, facts: data.facts,
+    assets: { envMap, glowTexture },
+    stageEl, overlay,
+    onPuzzleSolved: () => { window.__lastPuzzleSolved = (window.__lastPuzzleSolved || 0) + 1; },
+    playSfx: (n) => { window.__probeSfx.push(n); },
+    project: projectToStage,
+    biStack: (zh, en, opts) => biStackHTML(zh, en, opts),
+    formatToken: (n, l) => formatToken(n, l || ctx.lang),
+    formatInt,
+    t: (k) => k,
+  };
+  const inst = new mod.default(ctx);
+  window.__probeMeta = { id: mod.default.id, duration: mod.default.duration, puzzleStart: mod.default.puzzleStart, solveAt: mod.default.solveAt };
+  if (inst.init) await inst.init();
+  if (inst.root && !inst.root.parentElement) overlay.appendChild(inst.root);
+  inst.resize?.(1920, 1080);
+  inst.setLang?.(lang);
+  current = inst;
+  window.__probeCurrent = inst;
+  window.__probeExport = inst.exportPoster?.bind(inst);
+  return window.__probeMeta;
+};
+
+window.renderSceneAt = (t, stateOverrides = {}, dt = 0) => {
+  if (!current) return null;
+  if (stateOverrides.lang) {
+    current.setLang?.(stateOverrides.lang);
+  }
+  const meta = window.__probeMeta || {};
+  const mode = stateOverrides.mode || 'cinema';
+  const puzzleActive = meta.puzzleStart != null && (stateOverrides.puzzleActive ?? t >= meta.puzzleStart);
+  const st = {
+    mode,
+    globalT: t + (meta.globalOffset || 0),
+    pointer: stateOverrides.pointer || { x: 960, y: 540, nx: 0, ny: 0, down: false },
+    puzzle: {
+      active: puzzleActive && !stateOverrides.puzzleSolved,
+      solved: !!stateOverrides.puzzleSolved || (mode === 'cinema' && meta.solveAt != null && t >= meta.solveAt),
+      idleSec: stateOverrides.idleSec ?? 0,
+      hint: stateOverrides.hint || 0,
+    },
+  };
+  current.update?.(t, dt, st);
+  current.render?.(t, dt, st);
+  renderer.getContext().finish?.();
+  return true;
+};
+window.readyProbe = true;
+</script></body></html>

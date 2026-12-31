@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Token Yearbook 2026 · 个人 AI 算力年度影片</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050912'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23ffbe5c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23ffbe5c'/%3E%3Cpath d='M32 11v42M11 32h42M17 17l30 30M47 17 17 47' stroke='%23ffbe5c' stroke-width='2'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage" aria-label="Token Yearbook 2026 交互影片舞台">
+      <canvas id="gl" width="1920" height="1080"></canvas>
+      <canvas id="fx" width="1920" height="1080" aria-hidden="true"></canvas>
+      <div id="vignette" aria-hidden="true"></div>
+
+      <!-- Blueprint line-drawing opening (SVG, time-driven) -->
+      <div id="blueprint" class="hidden" aria-hidden="true">
+        <div class="bp-bg"></div>
+        <div class="bp-grid"></div>
+        <div id="bp-svg-wrap"></div>
+        <div id="bp-scan"></div>
+        <div class="bp-corner bp-tl"><span>FIG. 01</span><b>PELICAN BAY</b></div>
+        <div class="bp-corner bp-tr"><span>RIVIERA · 2026</span><b>TOKEN YEARBOOK</b></div>
+        <div class="bp-corner bp-bl"><span>DRAFT</span><b>28 SPOKES / 2 WHEELS</b></div>
+        <div class="bp-corner bp-br"><span>SCALE 1:1</span><b>ONE PERSON · ONE YEAR</b></div>
+      </div>
+
+      <div id="chapter-stamp" class="hidden" aria-hidden="true">
+        <span class="stamp-index">01</span>
+        <span class="stamp-rule"></span>
+        <span class="stamp-text">破壁点火</span>
+      </div>
+
+      <!-- Subtitles -->
+      <div id="captions" aria-live="polite">
+        <div class="cap-box"><span id="cap-text"></span></div>
+      </div>
+
+      <!-- Interactive puzzles (only with ?mode=interactive) -->
+      <div id="puzzle-layer" class="hidden"></div>
+
+      <!-- Poster gallery -->
+      <section id="gallery" class="hidden" aria-label="年度双海报">
+        <div class="gallery-backdrop"></div>
+        <div class="gallery-inner">
+          <div class="gallery-head">
+            <div class="gallery-kicker"><span class="k-line"></span><span id="gallery-kicker-text">TOKEN YEARBOOK 2026</span><span class="k-line"></span></div>
+            <h2 id="gallery-title">账单与星图 · 留存此年</h2>
+            <p id="gallery-sub">1600 × 2200 · PNG 高清导出</p>
+          </div>
+          <div class="gallery-posters">
+            <article class="poster-card" data-kind="ledger">
+              <div class="poster-frame"><img id="poster-img-ledger" alt="Ledger poster" /></div>
+              <div class="poster-meta">
+                <div class="poster-name"><span class="poster-dot gold"></span><span id="poster-label-ledger">账单海报</span></div>
+                <button class="btn-download" data-kind="ledger">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+                  <span id="poster-dl-ledger">下载账单海报</span>
+                </button>
+              </div>
+            </article>
+            <article class="poster-card" data-kind="starmap">
+              <div class="poster-frame"><img id="poster-img-starmap" alt="Star Map poster" /></div>
+              <div class="poster-meta">
+                <div class="poster-name"><span class="poster-dot cyan"></span><span id="poster-label-starmap">星图海报</span></div>
+                <button class="btn-download" data-kind="starmap">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+                  <span id="poster-dl-starmap">下载星图海报</span>
+                </button>
+              </div>
+            </article>
+          </div>
+          <div class="gallery-actions">
+            <button id="btn-replay" class="btn-replay">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <span id="replay-label">重新放映</span>
+            </button>
+            <span class="gallery-hint" id="gallery-hint">R · Replay</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- HUD: top bar -->
+      <header id="topbar" class="hud">
+        <div class="brand">
+          <span class="brand-wheel" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="20" cy="20" r="16"/><circle cx="20" cy="20" r="3.2" fill="currentColor" stroke="none"/>
+              <path d="M20 4v32M4 20h32M8.7 8.7l22.6 22.6M31.3 8.7 8.7 31.3"/>
+            </svg>
+          </span>
+          <span class="brand-name">TOKEN YEARBOOK</span>
+          <span class="brand-year">2026</span>
+        </div>
+
+        <div class="controls">
+          <button id="btn-voice" class="ctl toggle" type="button" title="V">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7"/><path class="wave" d="M18.7 6a9 9 0 0 1 0 12"/></svg>
+            <span id="voice-label">旁白</span>
+          </button>
+          <button id="btn-bgm" class="ctl toggle" type="button" title="B">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+            <span id="bgm-label">配乐</span>
+          </button>
+
+          <div class="seg" id="seg-lang" role="group" aria-label="Language">
+            <button type="button" data-lang="zh" class="active">中文</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+          <div class="seg currency" id="seg-currency" role="group" aria-label="Currency">
+            <button type="button" data-cur="CNY" class="active">¥ 人民币</button>
+            <button type="button" data-cur="USD">$ 美元</button>
+          </div>
+
+          <div class="transport" role="group" aria-label="Transport">
+            <button id="btn-prev" type="button" title="上一章">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M6 5h2.2v14H6zM19 5.6v12.8L9.4 12z"/></svg>
+            </button>
+            <button id="btn-play" class="play" type="button" title="Space">
+              <svg id="icon-play" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5.2v13.6L19.2 12z"/></svg>
+              <svg id="icon-pause" class="hidden" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+            </button>
+            <button id="btn-next" type="button" title="下一章">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M15.8 5H18v14h-2.2zM5 5.6v12.8L14.6 12z"/></svg>
+            </button>
+          </div>
+
+          <button id="btn-sound" class="gold-btn" type="button">
+            <span class="sound-pulse" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7"/><path d="M18.7 6a9 9 0 0 1 0 12"/></svg>
+            <span id="sound-label">点击任意位置开启声音</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- HUD: bottom progress -->
+      <footer id="bottombar" class="hud">
+        <div class="progress-meta">
+          <span id="time-cur">00:00</span>
+          <span class="progress-chapter" id="progress-chapter">破壁点火</span>
+          <span id="time-dur">01:34</span>
+        </div>
+        <div id="progress-track" role="slider" aria-label="Timeline" aria-valuemin="0" aria-valuemax="94.85" aria-valuenow="0" tabindex="0">
+          <div class="progress-rail"></div>
+          <div id="progress-fill"></div>
+          <div id="progress-buffer"></div>
+          <div id="progress-handle"></div>
+        </div>
+        <div id="progress-ticks"></div>
+      </footer>
+
+      <!-- Loading / fatal -->
+      <div id="loading">
+        <div class="loading-inner">
+          <div class="loading-wheel">
+            <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke="currentColor">
+              <circle cx="60" cy="60" r="52" stroke-opacity=".22" stroke-width="1.5"/>
+              <circle class="ring" cx="60" cy="60" r="52" stroke-width="2.4" stroke-dasharray="70 257" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="36" stroke-opacity=".18" stroke-width="1.2"/>
+              <g class="spokes" stroke-opacity=".5" stroke-width="1.1">
+                <path d="M60 24v72M24 60h72M34.5 34.5l51 51M85.5 34.5l-51 51"/>
+              </g>
+              <circle cx="60" cy="60" r="6" fill="#ffbe5c" stroke="none"/>
+            </svg>
+          </div>
+          <div class="loading-brand">TOKEN YEARBOOK <b>2026</b></div>
+          <div class="loading-text" id="loading-text">正在点亮年度星空</div>
+          <div class="loading-bar"><i></i></div>
+        </div>
+      </div>
+      <div id="fatal" class="hidden"></div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

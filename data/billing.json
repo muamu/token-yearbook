@@ -1,0 +1,269 @@
+{
+  "source": "make_example_data.py (synthetic example)",
+  "asOf": "2026-12-27",
+  "usdCny": 6.704,
+  "apiValue": {
+    "totalCny": 40215.55,
+    "totalUsd": 5998.74,
+    "detailCny": 34147.51,
+    "detailUsd": 5093.6,
+    "unsplitEstCny": 6068.04,
+    "unsplitEstUsd": 905.14,
+    "freeNominalCny": 1536.64,
+    "freeNominalUsd": 229.21,
+    "unsplitSharePct": 15.09,
+    "effectiveCnyPerM": 3.171,
+    "effectiveUsdPerM": 0.4729,
+    "cacheSavingCny": 146979.79,
+    "cacheSavingUsd": 21924.19
+  },
+  "recordedCost": {
+    "usd": 86.4,
+    "cny": 579.23,
+    "pricedCalls": 2318
+  },
+  "tokenCostSplit": {
+    "costCny": {
+      "input": 9213.95,
+      "output": 8602.48,
+      "cache_read": 16331.09,
+      "cache_write": 0.0
+    },
+    "sharePct": {
+      "input": 22.91,
+      "output": 21.39,
+      "cache_read": 40.61,
+      "cache_write": 0.0
+    },
+    "unitCnyPerM": {
+      "input": 9.9331,
+      "output": 77.726,
+      "cache_read": 1.6808,
+      "cache_write": 0.0
+    }
+  },
+  "byVendor": [
+    {
+      "vendor": "OpenAI",
+      "costCny": 18249.79,
+      "costUsd": 2722.22,
+      "sharePct": 45.38,
+      "tokens": 2128686189
+    },
+    {
+      "vendor": "Anthropic",
+      "costCny": 8415.32,
+      "costUsd": 1255.27,
+      "sharePct": 20.93,
+      "tokens": 2407442722
+    },
+    {
+      "vendor": "Google",
+      "costCny": 3235.91,
+      "costUsd": 482.68,
+      "sharePct": 8.05,
+      "tokens": 1697880650
+    },
+    {
+      "vendor": "Alibaba",
+      "costCny": 1159.43,
+      "costUsd": 172.95,
+      "sharePct": 2.88,
+      "tokens": 734903565
+    },
+    {
+      "vendor": "Z.ai / 智谱",
+      "costCny": 1139.44,
+      "costUsd": 169.96,
+      "sharePct": 2.83,
+      "tokens": 988318588
+    },
+    {
+      "vendor": "DeepSeek",
+      "costCny": 939.26,
+      "costUsd": 140.11,
+      "sharePct": 2.34,
+      "tokens": 1672539148
+    },
+    {
+      "vendor": "Moonshot",
+      "costCny": 638.41,
+      "costUsd": 95.23,
+      "sharePct": 1.59,
+      "tokens": 608196054
+    },
+    {
+      "vendor": "MiniMax",
+      "costCny": 369.94,
+      "costUsd": 55.18,
+      "sharePct": 0.92,
+      "tokens": 532171547
+    }
+  ],
+  "byModel": [
+    {
+      "model": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "costCny": 10551.61,
+      "costUsd": 1573.93,
+      "nominalCostCny": 10551.61,
+      "tokens": 912294081,
+      "sharePct": 26.24,
+      "calls": 12242,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "costCny": 6366.97,
+      "costUsd": 949.73,
+      "nominalCostCny": 6366.97,
+      "tokens": 785586570,
+      "sharePct": 15.83,
+      "calls": 10542,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "family": "Claude",
+      "costCny": 4282.1,
+      "costUsd": 638.74,
+      "nominalCostCny": 4282.1,
+      "tokens": 1583843899,
+      "sharePct": 10.65,
+      "calls": 21261,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "family": "Claude",
+      "costCny": 4133.23,
+      "costUsd": 616.53,
+      "nominalCostCny": 4133.23,
+      "tokens": 823598823,
+      "sharePct": 10.28,
+      "calls": 11052,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "Gemini Helium",
+      "vendor": "Google",
+      "family": "Gemini",
+      "costCny": 1909.09,
+      "costUsd": 284.77,
+      "nominalCostCny": 1909.09,
+      "tokens": 760245067,
+      "sharePct": 4.75,
+      "calls": 10202,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "costCny": 1331.21,
+      "costUsd": 198.57,
+      "nominalCostCny": 1331.21,
+      "tokens": 430805538,
+      "sharePct": 3.31,
+      "calls": 5781,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "vendor": "Google",
+      "family": "Gemini",
+      "costCny": 1326.81,
+      "costUsd": 197.91,
+      "nominalCostCny": 1326.81,
+      "tokens": 937635583,
+      "sharePct": 3.3,
+      "calls": 12583,
+      "priceBasis": "official_usd"
+    },
+    {
+      "model": "Qwen4-Max",
+      "vendor": "Alibaba",
+      "family": "Qwen",
+      "costCny": 1159.43,
+      "costUsd": 172.95,
+      "nominalCostCny": 1159.43,
+      "tokens": 734903565,
+      "sharePct": 2.88,
+      "calls": 9862,
+      "priceBasis": "official_cn"
+    },
+    {
+      "model": "GLM-5.3",
+      "vendor": "Z.ai / 智谱",
+      "family": "GLM",
+      "costCny": 1139.44,
+      "costUsd": 169.96,
+      "nominalCostCny": 1139.44,
+      "tokens": 988318588,
+      "sharePct": 2.83,
+      "calls": 13263,
+      "priceBasis": "official_cn"
+    },
+    {
+      "model": "DeepSeek V4.1",
+      "vendor": "DeepSeek",
+      "family": "DeepSeek",
+      "costCny": 815.41,
+      "costUsd": 121.63,
+      "nominalCostCny": 815.41,
+      "tokens": 1292416615,
+      "sharePct": 2.03,
+      "calls": 17344,
+      "priceBasis": "official_cn"
+    },
+    {
+      "model": "Kimi K3.2",
+      "vendor": "Moonshot",
+      "family": "Kimi",
+      "costCny": 638.41,
+      "costUsd": 95.23,
+      "nominalCostCny": 638.41,
+      "tokens": 608196054,
+      "sharePct": 1.59,
+      "calls": 8161,
+      "priceBasis": "official_cn"
+    },
+    {
+      "model": "MiniMax M4",
+      "vendor": "MiniMax",
+      "family": "MiniMax",
+      "costCny": 369.94,
+      "costUsd": 55.18,
+      "nominalCostCny": 369.94,
+      "tokens": 532171547,
+      "sharePct": 0.92,
+      "calls": 7141,
+      "priceBasis": "official_cn"
+    },
+    {
+      "model": "DeepSeek 1214",
+      "vendor": "DeepSeek",
+      "family": "DeepSeek",
+      "costCny": 123.85,
+      "costUsd": 18.47,
+      "nominalCostCny": 123.85,
+      "tokens": 380122533,
+      "sharePct": 0.31,
+      "calls": 5101,
+      "priceBasis": "official_cn"
+    }
+  ],
+  "subscriptionNote": {
+    "zh": "订阅制计划费用另行支付，不包含在 API 刊例价折算价值内。",
+    "en": "Subscription plan fees are billed separately and excluded from API list-price value."
+  },
+  "estimateNote": {
+    "zh": "刊例价折算：有明细的来源按真实 Token 拆分计价，未拆分明细的来源按明细均价估算；未覆盖 ≠ 0。已记录费用仅覆盖单个来源的部分调用。",
+    "en": "List-price estimate: split sources use measured token splits; unsplit sources are estimated at the detail mix average. Uncovered ≠ 0. Recorded cost covers partial calls of one source only."
+  }
+}

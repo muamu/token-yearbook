@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>V3 Match Cut Probe · transition.js</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #probe-stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; --ui-scale: 1; background: #02050d; }
+  #bg-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; z-index: 0; }
+  #scene-host { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 1; display: none; }
+  #gl-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  #probe-ui { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 10; pointer-events: none; }
+  #scene-overlays { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; overflow: hidden; z-index: 1; }
+  #ui-root { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 10; pointer-events: none; }
+  #global-hud { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; z-index: 20; }
+  #grid-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 30; display: none; pointer-events: none; }
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js","three/addons/":"../vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="probe-stage">
+  <div id="scene-host"><canvas id="gl-canvas" width="1920" height="1080"></canvas></div>
+  <canvas id="bg-canvas" width="1920" height="1080"></canvas>
+  <div id="probe-ui">
+    <div id="scene-overlays"></div>
+    <div id="ui-root"><div id="global-hud"></div></div>
+  </div>
+  <canvas id="grid-canvas" width="1920" height="1080"></canvas>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { TransitionTunnel } from '../src/core/transition.js';
+import { createGlowTexture } from '../src/shared/visual-kit.js';
+import { formatToken, formatInt, formatCostPair, formatCalls } from '../src/core/i18n.js';
+import { biStackHTML } from '../src/shared/typo.js';
+
+const stageEl = document.getElementById('probe-stage');
+const overlayEl = document.getElementById('scene-overlays');
+const bgCanvas = document.getElementById('bg-canvas');
+const gridCanvas = document.getElementById('grid-canvas');
+const sceneHost = document.getElementById('scene-host');
+
+// ---- scene renderer (underneath the transition overlay), mirrors engine.js stacking ----
+const sceneRenderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: true, alpha: false, preserveDrawingBuffer: true });
+sceneRenderer.setPixelRatio(1);
+sceneRenderer.setSize(1920, 1080, false);
+sceneRenderer.toneMapping = THREE.ACESFilmicToneMapping;
+sceneRenderer.toneMappingExposure = 1.05;
+sceneRenderer.outputColorSpace = THREE.SRGBColorSpace;
+sceneRenderer.autoClear = true;
+const pmrem = new THREE.PMREMGenerator(sceneRenderer);
+const envMap = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+pmrem.dispose();
+const glowTexture = createGlowTexture(128);
+
+// Transition overlay — the real class under test, inserted into #ui-root before #global-hud.
+const transition = new TransitionTunnel(sceneRenderer, envMap);
+transition.resize(1920, 1080);
+transition.hide();
+
+window.__mcErrors = [];
+window.addEventListener('error', (e) => window.__mcErrors.push('error: ' + (e.message || e.error)));
+window.addEventListener('unhandledrejection', (e) => window.__mcErrors.push('rejection: ' + (e.reason?.stack || e.reason?.message || String(e.reason))));
+
+// ---- 2D painted representative backgrounds (for dark / scene-like base under the overlay) ----
+const bg2d = bgCanvas.getContext('2d');
+function paintStars(ctx, n, seed, alpha, maxR) {
+  let s = seed >>> 0;
+  const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  for (let i = 0; i < n; i++) {
+    const x = rnd() * 1920, y = rnd() * 1080, r = 0.4 + rnd() * (maxR || 1.4);
+    const warm = rnd();
+    ctx.fillStyle = warm > 0.72 ? `rgba(255,236,205,${alpha * (0.4 + 0.6 * rnd())})` : `rgba(205,230,255,${alpha * (0.35 + 0.65 * rnd())})`;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+  }
+}
+function paintBg(kind) {
+  const W = 1920, H = 1080;
+  bg2d.setTransform(1, 0, 0, 1, 0, 0);
+  bg2d.clearRect(0, 0, W, H);
+  let g;
+  if (kind === 'ink') {
+    g = bg2d.createRadialGradient(960, 540, 40, 960, 540, 1050);
+    g.addColorStop(0, '#0a1628'); g.addColorStop(0.45, '#060d1c'); g.addColorStop(1, '#02040a');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, H);
+    paintStars(bg2d, 420, 11, 0.55, 1.3);
+  } else if (kind === 'prologue') {
+    g = bg2d.createRadialGradient(960, 540, 60, 960, 540, 1100);
+    g.addColorStop(0, '#0a1a2c'); g.addColorStop(0.5, '#050c18'); g.addColorStop(1, '#010307');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, H);
+    paintStars(bg2d, 500, 23, 0.5, 1.4);
+  } else if (kind === 'galaxy') {
+    g = bg2d.createRadialGradient(960, 470, 60, 960, 540, 1080);
+    g.addColorStop(0, '#0a1022'); g.addColorStop(0.55, '#050810'); g.addColorStop(1, '#010205');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, H);
+    paintStars(bg2d, 520, 37, 0.5, 1.5);
+  } else if (kind === 'ocean') {
+    g = bg2d.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#08182e'); g.addColorStop(0.42, '#0c2c44'); g.addColorStop(0.46, '#0a2238'); g.addColorStop(1, '#03101e');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, H);
+    paintStars(bg2d, 220, 53, 0.5, 1.2);
+    const hg = bg2d.createLinearGradient(0, 400, 0, 520);
+    hg.addColorStop(0, 'rgba(90,190,210,0)'); hg.addColorStop(0.5, 'rgba(90,190,210,0.10)'); hg.addColorStop(1, 'rgba(90,190,210,0)');
+    bg2d.fillStyle = hg; bg2d.fillRect(0, 400, W, 120);
+  } else if (kind === 'clock') {
+    g = bg2d.createRadialGradient(960, 500, 40, 960, 540, 1000);
+    g.addColorStop(0, '#0b1220'); g.addColorStop(0.5, '#05080f'); g.addColorStop(1, '#010204');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, H);
+  } else if (kind === 'agi') {
+    g = bg2d.createLinearGradient(0, 0, 0, 648);
+    g.addColorStop(0, '#07122b'); g.addColorStop(0.7, '#0c2148'); g.addColorStop(1, '#16325e');
+    bg2d.fillStyle = g; bg2d.fillRect(0, 0, W, 648);
+    bg2d.fillStyle = '#02040c'; bg2d.fillRect(0, 648, W, H - 648);
+    paintStars(bg2d, 180, 71, 0.45, 1.1);
+  } else if (kind === 'white') {
+    bg2d.fillStyle = '#e9eef5'; bg2d.fillRect(0, 0, W, H);
+  } else {
+    bg2d.fillStyle = '#000'; bg2d.fillRect(0, 0, W, H);
+  }
+}
+paintBg('ink');
+
+// ---- real-scene mounting (optional; reuses engine.js ctx shape) ----
+const data = await fetch('../data/yearbook.json').then((r) => r.json()).catch(() => ({}));
+const billing = await fetch('../data/billing.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const tmpV = new THREE.Vector3(), tmpV2 = new THREE.Vector3();
+function projectToStage(vec3, camera) {
+  if (!camera) return { x: -9999, y: -9999, visible: false, behind: true };
+  camera.updateMatrixWorld();
+  tmpV2.copy(vec3).applyMatrix4(camera.matrixWorldInverse);
+  const inFront = tmpV2.z < -0.05;
+  tmpV.copy(vec3).project(camera);
+  return { x: (tmpV.x * 0.5 + 0.5) * 1920, y: (-tmpV.y * 0.5 + 0.5) * 1080, visible: inFront && tmpV.z <= 1, behind: !inFront };
+}
+const sceneCache = new Map();
+window.ensureScene = async (file) => {
+  if (sceneCache.has(file)) return true;
+  try {
+    const mod = await import(/* @vite-ignore */ `../src/scenes/${file}`);
+    const ctx = {
+      THREE, renderer: sceneRenderer, width: 1920, height: 1080, lang: 'zh',
+      data, billing, facts: data?.facts || {},
+      formatCost: (obj, decimals = 0) => formatCostPair(obj, 'CNY', decimals),
+      formatMoneyCny: (cny, decimals = 0) => formatCostPair({ cny }, 'CNY', decimals),
+      formatCalls: (n, lang) => formatCalls(n, lang || 'zh'),
+      biStack: (zh, en, opts) => biStackHTML(zh, en, opts),
+      playOdoTick: () => {}, playOdoLock: () => {},
+      assets: { envMap, glowTexture },
+      stageEl, overlay: overlayEl,
+      onPuzzleSolved: () => {}, playSfx: () => {},
+      project: projectToStage,
+      formatToken: (n, lang) => formatToken(n, lang || 'zh'),
+      formatInt: (n) => formatInt(n),
+    };
+    const inst = new mod.default(ctx);
+    if (inst.init) await inst.init();
+    if (inst.root && !inst.root.parentElement) overlayEl.appendChild(inst.root);
+    inst.resize?.(1920, 1080);
+    inst.setLang?.('zh');
+    sceneCache.set(file, inst);
+    return true;
+  } catch (e) {
+    sceneCache.set(file, null);
+    window.__mcErrors.push('scene ' + file + ': ' + (e.message || e));
+    return false;
+  }
+};
+// Render a real scene at local time t into #gl-canvas (hidden unless showScene(true)).
+window.renderRealScene = async (file, t) => {
+  const ok = await window.ensureScene(file);
+  if (!ok) return false;
+  const inst = sceneCache.get(file);
+  for (const [f, other] of sceneCache.entries()) {
+    if (other?.root) other.root.style.display = f === file ? 'block' : 'none';
+  }
+  const st = {
+    mode: 'cinema', globalT: t, currency: 'CNY', voiceMode: 'generic',
+    pointer: { x: 960, y: 540, nx: 0, ny: 0, down: false },
+    puzzle: { active: false, solved: true, idleSec: 0, hint: 0 },
+  };
+  try {
+    inst.update?.(t, 0, st);
+    inst.render?.(t, 0, st);
+    sceneRenderer.getContext().finish?.();
+  } catch (e) { window.__mcErrors.push('render ' + file + '@' + t + ': ' + (e.message || e)); return false; }
+  sceneHost.style.display = 'block';
+  bgCanvas.style.display = 'none';
+  return true;
+};
+window.showPaintedBg = () => { sceneHost.style.display = 'none'; bgCanvas.style.display = 'block'; };
+
+// ---- transition control ----
+window.setTransition = (mode, u, t, fromHex, toHex) => {
+  transition.render(t, 0, u, fromHex || '#59e3ff', toHex || '#ffbe5c', mode);
+  return true;
+};
+window.hideTransition = () => transition.hide();
+window.paintBg = paintBg;
+
+// ---- reference grid overlay (self-check only; never part of shipped code) ----
+const grid2d = gridCanvas.getContext('2d');
+window.setGrid = (on, mode) => {
+  gridCanvas.style.display = on ? 'block' : 'none';
+  if (!on) return;
+  grid2d.clearRect(0, 0, 1920, 1080);
+  const cross = (x, y, r, col, label) => {
+    grid2d.strokeStyle = col; grid2d.lineWidth = 1;
+    grid2d.beginPath(); grid2d.moveTo(x - r, y); grid2d.lineTo(x + r, y); grid2d.moveTo(x, y - r); grid2d.lineTo(x, y + r); grid2d.stroke();
+    if (label) { grid2d.fillStyle = col; grid2d.font = '13px Menlo, monospace'; grid2d.fillText(label, x + 6, y - 6); }
+  };
+  const circle = (x, y, r, col, label) => {
+    grid2d.strokeStyle = col; grid2d.lineWidth = 1;
+    grid2d.beginPath(); grid2d.arc(x, y, r, 0, 6.2832); grid2d.stroke();
+    if (label) { grid2d.fillStyle = col; grid2d.font = '13px Menlo, monospace'; grid2d.fillText(label, x + r * 0.707 + 4, y - r * 0.707 - 2); }
+  };
+  const C = 'rgba(255,80,120,0.85)', G = 'rgba(120,255,190,0.8)', Y = 'rgba(255,220,120,0.85)';
+  cross(960, 540, 24, C, 'C(960,540)');
+  circle(960, 540, 150, G, 'r150'); 
+  if (mode === 0) {
+    [335, 316, 250, 194, 119, 18].forEach((r) => circle(960, 540, r, Y, 'r' + r));
+  } else if (mode === 1) {
+    cross(800, 565, 16, C, 'host'); cross(1120, 475, 16, C, 'comp');
+    circle(800, 565, 215, Y, '215'); circle(800, 565, 225, G, '225');
+    circle(1120, 475, 150, Y, '150'); circle(1120, 475, 160, G, '160');
+    grid2d.strokeStyle = 'rgba(160,180,255,0.5)'; grid2d.beginPath(); grid2d.moveTo(800, 565); grid2d.lineTo(1120, 475); grid2d.stroke();
+  } else if (mode === 2) {
+    grid2d.strokeStyle = Y; grid2d.lineWidth = 1; grid2d.beginPath();
+    for (let x = 0; x <= 1920; x += 4) { const y = 430 + 0.00034 * (x - 960) * (x - 960); if (x === 0) grid2d.moveTo(x, y); else grid2d.lineTo(x, y); }
+    grid2d.stroke();
+    circle(760, 490, 140, G, 'vortex r140');
+  } else if (mode === 3) {
+    [150, 141, 128, 70].forEach((r, i) => circle(960, 540, r, i === 0 ? Y : G, 'r' + r));
+  } else if (mode === 4) {
+    grid2d.strokeStyle = Y; grid2d.beginPath(); grid2d.moveTo(0, 648); grid2d.lineTo(1920, 648); grid2d.stroke();
+    grid2d.strokeStyle = 'rgba(160,220,255,0.75)';
+    for (const a of [0, 90, 180, 270]) { const ex = 430 * Math.cos(a * Math.PI / 180), ey = 430 * Math.sin(a * Math.PI / 180); grid2d.beginPath(); grid2d.moveTo(960, 540); grid2d.lineTo(960 + ex, 540 + ey); grid2d.stroke(); }
+    // outer diamond (half-side 140 rotated 45) + inner square 70
+    grid2d.beginPath();
+    const dv = [[0, -197.99], [197.99, 0], [0, 197.99], [-197.99, 0]];
+    dv.forEach(([dx, dy], i) => { if (i === 0) grid2d.moveTo(960 + dx, 540 + dy); else grid2d.lineTo(960 + dx, 540 + dy); });
+    grid2d.closePath(); grid2d.stroke();
+    grid2d.strokeStyle = 'rgba(255,170,90,0.8)'; grid2d.strokeRect(960 - 70, 540 - 70, 140, 140);
+  }
+};
+
+// ---- shot API ----
+window.setBg = (kind) => { paintBg(kind); sceneHost.style.display = 'none'; bgCanvas.style.display = 'block'; return true; };
+window.readyProbe = true;
+</script>
+</body>
+</html>

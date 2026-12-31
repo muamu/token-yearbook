@@ -1,0 +1,43 @@
+{
+ "variant": "iterative",
+ "method": "lossless PNG full-frame diff at 960x540; picture region excludes 90px top HUD and 130px bottom bar",
+ "a_b_with_time_jump": {
+  "full": {
+   "meanAbsDiff": 0.7366,
+   "maxAbsDiff": 148,
+   "pixelsDiffOver2Pct": 2.22
+  },
+  "picture": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  },
+  "chrome": {
+   "meanAbsDiff": 3.6161,
+   "maxAbsDiff": 148,
+   "pixelsDiffOver2Pct": 10.899
+  }
+ },
+ "b_c_same_time": {
+  "full": {
+   "meanAbsDiff": 0.002,
+   "maxAbsDiff": 4,
+   "pixelsDiffOver2Pct": 0.03
+  },
+  "picture": {
+   "meanAbsDiff": 0.0025,
+   "maxAbsDiff": 4,
+   "pixelsDiffOver2Pct": 0.037
+  },
+  "chrome": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  }
+ },
+ "criteria": {
+  "meanAbsDiffMax": 0.5,
+  "pixelsDiffOver2PctMax": 0.1
+ },
+ "passed": true
+}

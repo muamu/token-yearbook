@@ -1,0 +1,5602 @@
+{
+  "summary": {
+    "year": 2026,
+    "first_day": "2026-01-05",
+    "last_day": "2026-12-27",
+    "active_days": 258,
+    "total": 12684000000,
+    "total_after_dedup": 12667732177,
+    "calls": 169962,
+    "total_sessions": 5176,
+    "source_count": 12,
+    "detail_source_count": 10,
+    "detail_total": 10770138463,
+    "detail_share_pct": 84.91,
+    "unsplit_total": 1913861537,
+    "input": 927602188,
+    "output": 110676910,
+    "cache_read": 9716333904,
+    "reasoning": 15525461,
+    "cache_hit_rate": 91.29,
+    "cost": 86.4
+  },
+  "months": [
+    {
+      "month": "2026-01",
+      "label": "1月",
+      "total_all": 429235714,
+      "total": 381902898,
+      "detail_total": 381902898,
+      "unsplit_total": 47332816,
+      "mac_total": 351975168,
+      "win_total": 77260546,
+      "calls_all": 5752,
+      "calls": 5127,
+      "cache_hit_rate": 91.83,
+      "share_all_pct": 3.38,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 221330089
+    },
+    {
+      "month": "2026-02",
+      "label": "2月",
+      "total_all": 555197920,
+      "total": 493463769,
+      "detail_total": 493463769,
+      "unsplit_total": 61734151,
+      "mac_total": 386265064,
+      "win_total": 168932856,
+      "calls_all": 7440,
+      "calls": 6622,
+      "cache_hit_rate": 91.8,
+      "share_all_pct": 4.38,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 198162616
+    },
+    {
+      "month": "2026-03",
+      "label": "3月",
+      "total_all": 974984472,
+      "total": 884099445,
+      "detail_total": 884099445,
+      "unsplit_total": 90885027,
+      "mac_total": 738936558,
+      "win_total": 236047914,
+      "calls_all": 13065,
+      "calls": 11877,
+      "cache_hit_rate": 91.38,
+      "share_all_pct": 7.69,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 289032511
+    },
+    {
+      "month": "2026-04",
+      "label": "4月",
+      "total_all": 927746275,
+      "total": 847051756,
+      "detail_total": 847051756,
+      "unsplit_total": 80694519,
+      "mac_total": 663570237,
+      "win_total": 264176038,
+      "calls_all": 12430,
+      "calls": 11365,
+      "cache_hit_rate": 91.21,
+      "share_all_pct": 7.31,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 276920766
+    },
+    {
+      "month": "2026-05",
+      "label": "5月",
+      "total_all": 975414918,
+      "total": 909535910,
+      "detail_total": 909535910,
+      "unsplit_total": 65879008,
+      "mac_total": 727279296,
+      "win_total": 248135622,
+      "calls_all": 13070,
+      "calls": 12185,
+      "cache_hit_rate": 91.43,
+      "share_all_pct": 7.69,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 297348278
+    },
+    {
+      "month": "2026-06",
+      "label": "6月",
+      "total_all": 256949146,
+      "total": 237314890,
+      "detail_total": 237314890,
+      "unsplit_total": 19634256,
+      "mac_total": 200713971,
+      "win_total": 56235175,
+      "calls_all": 3443,
+      "calls": 3181,
+      "cache_hit_rate": 91.09,
+      "share_all_pct": 2.03,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 77583714
+    },
+    {
+      "month": "2026-07",
+      "label": "7月",
+      "total_all": 0,
+      "total": 0,
+      "detail_total": 0,
+      "unsplit_total": 0,
+      "mac_total": 0,
+      "win_total": 0,
+      "calls_all": 0,
+      "calls": 0,
+      "cache_hit_rate": 0.0,
+      "share_all_pct": 0.0,
+      "top_model": "",
+      "top_model_tokens": 0
+    },
+    {
+      "month": "2026-08",
+      "label": "8月",
+      "total_all": 968432447,
+      "total": 877474249,
+      "detail_total": 877474249,
+      "unsplit_total": 90958198,
+      "mac_total": 680327284,
+      "win_total": 288105163,
+      "calls_all": 12975,
+      "calls": 11761,
+      "cache_hit_rate": 90.99,
+      "share_all_pct": 7.64,
+      "top_model": "DeepSeek V4.1",
+      "top_model_tokens": 286866581
+    },
+    {
+      "month": "2026-09",
+      "label": "9月",
+      "total_all": 1310401834,
+      "total": 1082477852,
+      "detail_total": 1082477852,
+      "unsplit_total": 227923982,
+      "mac_total": 830933653,
+      "win_total": 479468181,
+      "calls_all": 17559,
+      "calls": 14516,
+      "cache_hit_rate": 90.92,
+      "share_all_pct": 10.33,
+      "top_model": "Claude Fable 5.2",
+      "top_model_tokens": 309633253
+    },
+    {
+      "month": "2026-10",
+      "label": "10月",
+      "total_all": 1857487785,
+      "total": 1523972200,
+      "detail_total": 1523972200,
+      "unsplit_total": 333515585,
+      "mac_total": 1047555647,
+      "win_total": 809932138,
+      "calls_all": 24889,
+      "calls": 20466,
+      "cache_hit_rate": 91.38,
+      "share_all_pct": 14.64,
+      "top_model": "Claude Fable 5.2",
+      "top_model_tokens": 392776340
+    },
+    {
+      "month": "2026-11",
+      "label": "11月",
+      "total_all": 2455334952,
+      "total": 2021087749,
+      "detail_total": 2021087749,
+      "unsplit_total": 434247203,
+      "mac_total": 1447421349,
+      "win_total": 1007913603,
+      "calls_all": 32904,
+      "calls": 27219,
+      "cache_hit_rate": 91.48,
+      "share_all_pct": 19.36,
+      "top_model": "Claude Fable 5.2",
+      "top_model_tokens": 434829550
+    },
+    {
+      "month": "2026-12",
+      "label": "12月",
+      "total_all": 1972814537,
+      "total": 1511757745,
+      "detail_total": 1511757745,
+      "unsplit_total": 461056792,
+      "mac_total": 1046027597,
+      "win_total": 926786940,
+      "calls_all": 26435,
+      "calls": 20216,
+      "cache_hit_rate": 90.98,
+      "share_all_pct": 15.55,
+      "top_model": "Claude Fable 5.2",
+      "top_model_tokens": 222317315
+    }
+  ],
+  "activeDays": [
+    {
+      "day": "2026-01-05",
+      "total": 24774638,
+      "calls": 332,
+      "mac_total": 19872541,
+      "win_total": 4902097,
+      "unsplit_total": 2579546
+    },
+    {
+      "day": "2026-01-07",
+      "total": 18864153,
+      "calls": 253,
+      "mac_total": 14190336,
+      "win_total": 4673817,
+      "unsplit_total": 2180996
+    },
+    {
+      "day": "2026-01-10",
+      "total": 23591766,
+      "calls": 316,
+      "mac_total": 15156433,
+      "win_total": 8435333,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-01-13",
+      "total": 24600003,
+      "calls": 330,
+      "mac_total": 24600003,
+      "win_total": 0,
+      "unsplit_total": 3988350
+    },
+    {
+      "day": "2026-01-14",
+      "total": 28258595,
+      "calls": 379,
+      "mac_total": 19140109,
+      "win_total": 9118486,
+      "unsplit_total": 4876853
+    },
+    {
+      "day": "2026-01-16",
+      "total": 29656708,
+      "calls": 397,
+      "mac_total": 22502114,
+      "win_total": 7154594,
+      "unsplit_total": 3524907
+    },
+    {
+      "day": "2026-01-17",
+      "total": 33811869,
+      "calls": 453,
+      "mac_total": 25796337,
+      "win_total": 8015532,
+      "unsplit_total": 4124434
+    },
+    {
+      "day": "2026-01-18",
+      "total": 33077132,
+      "calls": 443,
+      "mac_total": 33077132,
+      "win_total": 0,
+      "unsplit_total": 5018566
+    },
+    {
+      "day": "2026-01-20",
+      "total": 23285967,
+      "calls": 312,
+      "mac_total": 18415327,
+      "win_total": 4870640,
+      "unsplit_total": 2500918
+    },
+    {
+      "day": "2026-01-22",
+      "total": 34011897,
+      "calls": 456,
+      "mac_total": 26841193,
+      "win_total": 7170704,
+      "unsplit_total": 3430653
+    },
+    {
+      "day": "2026-01-23",
+      "total": 25797224,
+      "calls": 346,
+      "mac_total": 25797224,
+      "win_total": 0,
+      "unsplit_total": 3290808
+    },
+    {
+      "day": "2026-01-24",
+      "total": 29704485,
+      "calls": 398,
+      "mac_total": 23527397,
+      "win_total": 6177088,
+      "unsplit_total": 3184084
+    },
+    {
+      "day": "2026-01-28",
+      "total": 20834475,
+      "calls": 279,
+      "mac_total": 15367365,
+      "win_total": 5467110,
+      "unsplit_total": 2941144
+    },
+    {
+      "day": "2026-01-29",
+      "total": 24866718,
+      "calls": 333,
+      "mac_total": 24866718,
+      "win_total": 0,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-01-30",
+      "total": 32133031,
+      "calls": 431,
+      "mac_total": 25416611,
+      "win_total": 6716420,
+      "unsplit_total": 3343222
+    },
+    {
+      "day": "2026-01-31",
+      "total": 21967053,
+      "calls": 294,
+      "mac_total": 17408328,
+      "win_total": 4558725,
+      "unsplit_total": 2348335
+    },
+    {
+      "day": "2026-02-01",
+      "total": 31334692,
+      "calls": 420,
+      "mac_total": 10251429,
+      "win_total": 21083263,
+      "unsplit_total": 10251429
+    },
+    {
+      "day": "2026-02-02",
+      "total": 31245013,
+      "calls": 419,
+      "mac_total": 21719474,
+      "win_total": 9525539,
+      "unsplit_total": 4751690
+    },
+    {
+      "day": "2026-02-04",
+      "total": 36097075,
+      "calls": 484,
+      "mac_total": 18197522,
+      "win_total": 17899553,
+      "unsplit_total": 5483815
+    },
+    {
+      "day": "2026-02-05",
+      "total": 31641239,
+      "calls": 424,
+      "mac_total": 22823052,
+      "win_total": 8818187,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-02-06",
+      "total": 25298799,
+      "calls": 339,
+      "mac_total": 19026739,
+      "win_total": 6272060,
+      "unsplit_total": 2868748
+    },
+    {
+      "day": "2026-02-07",
+      "total": 25427070,
+      "calls": 341,
+      "mac_total": 17479099,
+      "win_total": 7947971,
+      "unsplit_total": 2290884
+    },
+    {
+      "day": "2026-02-09",
+      "total": 31767021,
+      "calls": 426,
+      "mac_total": 19750775,
+      "win_total": 12016246,
+      "unsplit_total": 3803434
+    },
+    {
+      "day": "2026-02-10",
+      "total": 21171774,
+      "calls": 284,
+      "mac_total": 15716860,
+      "win_total": 5454914,
+      "unsplit_total": 1646131
+    },
+    {
+      "day": "2026-02-11",
+      "total": 24135619,
+      "calls": 323,
+      "mac_total": 19521645,
+      "win_total": 4613974,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-02-14",
+      "total": 24047247,
+      "calls": 322,
+      "mac_total": 17931155,
+      "win_total": 6116092,
+      "unsplit_total": 1831295
+    },
+    {
+      "day": "2026-02-15",
+      "total": 35308098,
+      "calls": 473,
+      "mac_total": 26889516,
+      "win_total": 8418582,
+      "unsplit_total": 4261637
+    },
+    {
+      "day": "2026-02-18",
+      "total": 27708087,
+      "calls": 371,
+      "mac_total": 20949530,
+      "win_total": 6758557,
+      "unsplit_total": 3232790
+    },
+    {
+      "day": "2026-02-19",
+      "total": 22739246,
+      "calls": 305,
+      "mac_total": 14407510,
+      "win_total": 8331736,
+      "unsplit_total": 2503618
+    },
+    {
+      "day": "2026-02-20",
+      "total": 29668339,
+      "calls": 398,
+      "mac_total": 25556741,
+      "win_total": 4111598,
+      "unsplit_total": 2928594
+    },
+    {
+      "day": "2026-02-21",
+      "total": 27517980,
+      "calls": 369,
+      "mac_total": 19957653,
+      "win_total": 7560327,
+      "unsplit_total": 3878077
+    },
+    {
+      "day": "2026-02-22",
+      "total": 20925309,
+      "calls": 280,
+      "mac_total": 15575049,
+      "win_total": 5350260,
+      "unsplit_total": 1547658
+    },
+    {
+      "day": "2026-02-24",
+      "total": 21645585,
+      "calls": 290,
+      "mac_total": 15131932,
+      "win_total": 6513653,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-02-26",
+      "total": 29869267,
+      "calls": 400,
+      "mac_total": 29869267,
+      "win_total": 0,
+      "unsplit_total": 3297815
+    },
+    {
+      "day": "2026-02-27",
+      "total": 19728038,
+      "calls": 264,
+      "mac_total": 16236045,
+      "win_total": 3491993,
+      "unsplit_total": 1672475
+    },
+    {
+      "day": "2026-02-28",
+      "total": 37922422,
+      "calls": 508,
+      "mac_total": 19274071,
+      "win_total": 18648351,
+      "unsplit_total": 5484061
+    },
+    {
+      "day": "2026-03-01",
+      "total": 42240645,
+      "calls": 566,
+      "mac_total": 34661873,
+      "win_total": 7578772,
+      "unsplit_total": 3584009
+    },
+    {
+      "day": "2026-03-02",
+      "total": 40223973,
+      "calls": 539,
+      "mac_total": 29574745,
+      "win_total": 10649228,
+      "unsplit_total": 3162458
+    },
+    {
+      "day": "2026-03-03",
+      "total": 31429223,
+      "calls": 421,
+      "mac_total": 19980162,
+      "win_total": 11449061,
+      "unsplit_total": 3357095
+    },
+    {
+      "day": "2026-03-04",
+      "total": 24600439,
+      "calls": 330,
+      "mac_total": 21283699,
+      "win_total": 3316740,
+      "unsplit_total": 2635124
+    },
+    {
+      "day": "2026-03-05",
+      "total": 33632707,
+      "calls": 451,
+      "mac_total": 26817565,
+      "win_total": 6815142,
+      "unsplit_total": 3595279
+    },
+    {
+      "day": "2026-03-06",
+      "total": 26857947,
+      "calls": 360,
+      "mac_total": 17840292,
+      "win_total": 9017655,
+      "unsplit_total": 2746550
+    },
+    {
+      "day": "2026-03-07",
+      "total": 60968666,
+      "calls": 817,
+      "mac_total": 48282821,
+      "win_total": 12685845,
+      "unsplit_total": 6405013
+    },
+    {
+      "day": "2026-03-08",
+      "total": 45473870,
+      "calls": 609,
+      "mac_total": 27551246,
+      "win_total": 17922624,
+      "unsplit_total": 5339969
+    },
+    {
+      "day": "2026-03-10",
+      "total": 32462738,
+      "calls": 435,
+      "mac_total": 22458198,
+      "win_total": 10004540,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-03-11",
+      "total": 30242244,
+      "calls": 405,
+      "mac_total": 25256002,
+      "win_total": 4986242,
+      "unsplit_total": 2575453
+    },
+    {
+      "day": "2026-03-12",
+      "total": 41598594,
+      "calls": 557,
+      "mac_total": 28859036,
+      "win_total": 12739558,
+      "unsplit_total": 3895029
+    },
+    {
+      "day": "2026-03-13",
+      "total": 29009368,
+      "calls": 389,
+      "mac_total": 29009368,
+      "win_total": 0,
+      "unsplit_total": 6180426
+    },
+    {
+      "day": "2026-03-14",
+      "total": 52316710,
+      "calls": 701,
+      "mac_total": 37661117,
+      "win_total": 14655593,
+      "unsplit_total": 4483090
+    },
+    {
+      "day": "2026-03-15",
+      "total": 42538177,
+      "calls": 570,
+      "mac_total": 36599675,
+      "win_total": 5938502,
+      "unsplit_total": 4404785
+    },
+    {
+      "day": "2026-03-16",
+      "total": 34641844,
+      "calls": 464,
+      "mac_total": 22753089,
+      "win_total": 11888755,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-03-17",
+      "total": 28522936,
+      "calls": 382,
+      "mac_total": 20488184,
+      "win_total": 8034752,
+      "unsplit_total": 2517718
+    },
+    {
+      "day": "2026-03-18",
+      "total": 39004274,
+      "calls": 523,
+      "mac_total": 31485477,
+      "win_total": 7518797,
+      "unsplit_total": 3662440
+    },
+    {
+      "day": "2026-03-19",
+      "total": 36426262,
+      "calls": 488,
+      "mac_total": 27261752,
+      "win_total": 9164510,
+      "unsplit_total": 2912049
+    },
+    {
+      "day": "2026-03-20",
+      "total": 44404395,
+      "calls": 595,
+      "mac_total": 33761543,
+      "win_total": 10642852,
+      "unsplit_total": 3322261
+    },
+    {
+      "day": "2026-03-21",
+      "total": 34921614,
+      "calls": 468,
+      "mac_total": 23999688,
+      "win_total": 10921926,
+      "unsplit_total": 3136140
+    },
+    {
+      "day": "2026-03-22",
+      "total": 37018708,
+      "calls": 496,
+      "mac_total": 37018708,
+      "win_total": 0,
+      "unsplit_total": 3805509
+    },
+    {
+      "day": "2026-03-24",
+      "total": 37964935,
+      "calls": 509,
+      "mac_total": 30016526,
+      "win_total": 7948409,
+      "unsplit_total": 5744964
+    },
+    {
+      "day": "2026-03-26",
+      "total": 55649413,
+      "calls": 746,
+      "mac_total": 33739841,
+      "win_total": 21909572,
+      "unsplit_total": 6107830
+    },
+    {
+      "day": "2026-03-27",
+      "total": 34896270,
+      "calls": 468,
+      "mac_total": 28915556,
+      "win_total": 5980714,
+      "unsplit_total": 3090622
+    },
+    {
+      "day": "2026-03-31",
+      "total": 57938520,
+      "calls": 776,
+      "mac_total": 43660395,
+      "win_total": 14278125,
+      "unsplit_total": 4221214
+    },
+    {
+      "day": "2026-04-02",
+      "total": 33752166,
+      "calls": 452,
+      "mac_total": 21195821,
+      "win_total": 12556345,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-04-03",
+      "total": 29411618,
+      "calls": 394,
+      "mac_total": 18855656,
+      "win_total": 10555962,
+      "unsplit_total": 2527153
+    },
+    {
+      "day": "2026-04-05",
+      "total": 33987592,
+      "calls": 455,
+      "mac_total": 25220657,
+      "win_total": 8766935,
+      "unsplit_total": 2776706
+    },
+    {
+      "day": "2026-04-06",
+      "total": 37623796,
+      "calls": 504,
+      "mac_total": 24599390,
+      "win_total": 13024406,
+      "unsplit_total": 3388167
+    },
+    {
+      "day": "2026-04-07",
+      "total": 46346357,
+      "calls": 621,
+      "mac_total": 37789879,
+      "win_total": 8556478,
+      "unsplit_total": 3775653
+    },
+    {
+      "day": "2026-04-08",
+      "total": 30581857,
+      "calls": 410,
+      "mac_total": 21083723,
+      "win_total": 9498134,
+      "unsplit_total": 2329680
+    },
+    {
+      "day": "2026-04-09",
+      "total": 38496803,
+      "calls": 516,
+      "mac_total": 34216071,
+      "win_total": 4280732,
+      "unsplit_total": 3290961
+    },
+    {
+      "day": "2026-04-10",
+      "total": 49957793,
+      "calls": 669,
+      "mac_total": 28766448,
+      "win_total": 21191345,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-04-12",
+      "total": 33768959,
+      "calls": 453,
+      "mac_total": 16788167,
+      "win_total": 16980792,
+      "unsplit_total": 3888434
+    },
+    {
+      "day": "2026-04-13",
+      "total": 37420925,
+      "calls": 501,
+      "mac_total": 30254720,
+      "win_total": 7166205,
+      "unsplit_total": 3381510
+    },
+    {
+      "day": "2026-04-14",
+      "total": 28926754,
+      "calls": 388,
+      "mac_total": 23768679,
+      "win_total": 5158075,
+      "unsplit_total": 4051874
+    },
+    {
+      "day": "2026-04-15",
+      "total": 53233285,
+      "calls": 713,
+      "mac_total": 33059365,
+      "win_total": 20173920,
+      "unsplit_total": 4792009
+    },
+    {
+      "day": "2026-04-16",
+      "total": 48223898,
+      "calls": 646,
+      "mac_total": 33642704,
+      "win_total": 14581194,
+      "unsplit_total": 3686499
+    },
+    {
+      "day": "2026-04-17",
+      "total": 32350402,
+      "calls": 433,
+      "mac_total": 20666720,
+      "win_total": 11683682,
+      "unsplit_total": 2760547
+    },
+    {
+      "day": "2026-04-18",
+      "total": 33875999,
+      "calls": 454,
+      "mac_total": 33875999,
+      "win_total": 0,
+      "unsplit_total": 3377400
+    },
+    {
+      "day": "2026-04-20",
+      "total": 53510846,
+      "calls": 717,
+      "mac_total": 34881508,
+      "win_total": 18629338,
+      "unsplit_total": 6025288
+    },
+    {
+      "day": "2026-04-22",
+      "total": 32005569,
+      "calls": 429,
+      "mac_total": 20887035,
+      "win_total": 11118534,
+      "unsplit_total": 3357791
+    },
+    {
+      "day": "2026-04-23",
+      "total": 72197823,
+      "calls": 967,
+      "mac_total": 47078444,
+      "win_total": 25119379,
+      "unsplit_total": 6045703
+    },
+    {
+      "day": "2026-04-24",
+      "total": 32634132,
+      "calls": 437,
+      "mac_total": 24661947,
+      "win_total": 7972185,
+      "unsplit_total": 2412435
+    },
+    {
+      "day": "2026-04-26",
+      "total": 34685808,
+      "calls": 465,
+      "mac_total": 22464364,
+      "win_total": 12221444,
+      "unsplit_total": 2751154
+    },
+    {
+      "day": "2026-04-28",
+      "total": 53303186,
+      "calls": 714,
+      "mac_total": 46724363,
+      "win_total": 6578823,
+      "unsplit_total": 7861892
+    },
+    {
+      "day": "2026-04-29",
+      "total": 38784307,
+      "calls": 520,
+      "mac_total": 31132548,
+      "win_total": 7651759,
+      "unsplit_total": 3563697
+    },
+    {
+      "day": "2026-04-30",
+      "total": 42666400,
+      "calls": 572,
+      "mac_total": 31956029,
+      "win_total": 10710371,
+      "unsplit_total": 4649966
+    },
+    {
+      "day": "2026-05-01",
+      "total": 56352283,
+      "calls": 755,
+      "mac_total": 36044728,
+      "win_total": 20307555,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-05-03",
+      "total": 52414439,
+      "calls": 702,
+      "mac_total": 39313264,
+      "win_total": 13101175,
+      "unsplit_total": 4717293
+    },
+    {
+      "day": "2026-05-04",
+      "total": 33804724,
+      "calls": 453,
+      "mac_total": 26274863,
+      "win_total": 7529861,
+      "unsplit_total": 3363706
+    },
+    {
+      "day": "2026-05-05",
+      "total": 41962134,
+      "calls": 562,
+      "mac_total": 33145793,
+      "win_total": 8816341,
+      "unsplit_total": 3181829
+    },
+    {
+      "day": "2026-05-06",
+      "total": 50073648,
+      "calls": 671,
+      "mac_total": 38967333,
+      "win_total": 11106315,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-05-07",
+      "total": 38800161,
+      "calls": 520,
+      "mac_total": 27781099,
+      "win_total": 11019062,
+      "unsplit_total": 2550782
+    },
+    {
+      "day": "2026-05-09",
+      "total": 31806738,
+      "calls": 426,
+      "mac_total": 21166570,
+      "win_total": 10640168,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-05-10",
+      "total": 47089379,
+      "calls": 631,
+      "mac_total": 36175934,
+      "win_total": 10913445,
+      "unsplit_total": 3939100
+    },
+    {
+      "day": "2026-05-11",
+      "total": 33279793,
+      "calls": 446,
+      "mac_total": 22454064,
+      "win_total": 10825729,
+      "unsplit_total": 2571237
+    },
+    {
+      "day": "2026-05-13",
+      "total": 53084864,
+      "calls": 711,
+      "mac_total": 32346882,
+      "win_total": 20737982,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-05-14",
+      "total": 47223489,
+      "calls": 633,
+      "mac_total": 34791034,
+      "win_total": 12432455,
+      "unsplit_total": 4561308
+    },
+    {
+      "day": "2026-05-15",
+      "total": 48947101,
+      "calls": 656,
+      "mac_total": 34009911,
+      "win_total": 14937190,
+      "unsplit_total": 3519433
+    },
+    {
+      "day": "2026-05-16",
+      "total": 39859516,
+      "calls": 534,
+      "mac_total": 28582780,
+      "win_total": 11276736,
+      "unsplit_total": 3315043
+    },
+    {
+      "day": "2026-05-17",
+      "total": 48200729,
+      "calls": 646,
+      "mac_total": 32494548,
+      "win_total": 15706181,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-05-20",
+      "total": 38796542,
+      "calls": 520,
+      "mac_total": 38796542,
+      "win_total": 0,
+      "unsplit_total": 4659758
+    },
+    {
+      "day": "2026-05-22",
+      "total": 55026045,
+      "calls": 737,
+      "mac_total": 41438702,
+      "win_total": 13587343,
+      "unsplit_total": 4157649
+    },
+    {
+      "day": "2026-05-24",
+      "total": 41906913,
+      "calls": 562,
+      "mac_total": 31054752,
+      "win_total": 10852161,
+      "unsplit_total": 5241862
+    },
+    {
+      "day": "2026-05-25",
+      "total": 49803368,
+      "calls": 667,
+      "mac_total": 49803368,
+      "win_total": 0,
+      "unsplit_total": 5160310
+    },
+    {
+      "day": "2026-05-26",
+      "total": 38075632,
+      "calls": 510,
+      "mac_total": 28706117,
+      "win_total": 9369515,
+      "unsplit_total": 2836522
+    },
+    {
+      "day": "2026-05-27",
+      "total": 41696763,
+      "calls": 559,
+      "mac_total": 32300722,
+      "win_total": 9396041,
+      "unsplit_total": 4386979
+    },
+    {
+      "day": "2026-05-29",
+      "total": 47729797,
+      "calls": 640,
+      "mac_total": 34612057,
+      "win_total": 13117740,
+      "unsplit_total": 3981442
+    },
+    {
+      "day": "2026-05-31",
+      "total": 39480860,
+      "calls": 529,
+      "mac_total": 27018233,
+      "win_total": 12462627,
+      "unsplit_total": 3734755
+    },
+    {
+      "day": "2026-06-02",
+      "total": 24856605,
+      "calls": 333,
+      "mac_total": 17414655,
+      "win_total": 7441950,
+      "unsplit_total": 1781880
+    },
+    {
+      "day": "2026-06-03",
+      "total": 28935169,
+      "calls": 388,
+      "mac_total": 23854533,
+      "win_total": 5080636,
+      "unsplit_total": 2318147
+    },
+    {
+      "day": "2026-06-04",
+      "total": 34398318,
+      "calls": 461,
+      "mac_total": 23789522,
+      "win_total": 10608796,
+      "unsplit_total": 2401098
+    },
+    {
+      "day": "2026-06-05",
+      "total": 25070662,
+      "calls": 336,
+      "mac_total": 21631548,
+      "win_total": 3439114,
+      "unsplit_total": 2608522
+    },
+    {
+      "day": "2026-06-07",
+      "total": 26288134,
+      "calls": 352,
+      "mac_total": 20022530,
+      "win_total": 6265604,
+      "unsplit_total": 2162883
+    },
+    {
+      "day": "2026-06-09",
+      "total": 28302476,
+      "calls": 379,
+      "mac_total": 19301281,
+      "win_total": 9001195,
+      "unsplit_total": 2105550
+    },
+    {
+      "day": "2026-06-10",
+      "total": 24163111,
+      "calls": 324,
+      "mac_total": 20231669,
+      "win_total": 3931442,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-06-11",
+      "total": 29850142,
+      "calls": 400,
+      "mac_total": 25358816,
+      "win_total": 4491326,
+      "unsplit_total": 3471594
+    },
+    {
+      "day": "2026-06-12",
+      "total": 35084529,
+      "calls": 470,
+      "mac_total": 29109417,
+      "win_total": 5975112,
+      "unsplit_total": 2784582
+    },
+    {
+      "day": "2026-08-01",
+      "total": 53735740,
+      "calls": 720,
+      "mac_total": 37650729,
+      "win_total": 16085011,
+      "unsplit_total": 4858685
+    },
+    {
+      "day": "2026-08-02",
+      "total": 37852488,
+      "calls": 507,
+      "mac_total": 29506839,
+      "win_total": 8345649,
+      "unsplit_total": 3784776
+    },
+    {
+      "day": "2026-08-03",
+      "total": 46223422,
+      "calls": 619,
+      "mac_total": 31274144,
+      "win_total": 14949278,
+      "unsplit_total": 3774069
+    },
+    {
+      "day": "2026-08-05",
+      "total": 30256717,
+      "calls": 405,
+      "mac_total": 19033004,
+      "win_total": 11223713,
+      "unsplit_total": 3228411
+    },
+    {
+      "day": "2026-08-06",
+      "total": 32979006,
+      "calls": 442,
+      "mac_total": 21778446,
+      "win_total": 11200560,
+      "unsplit_total": 2611408
+    },
+    {
+      "day": "2026-08-07",
+      "total": 46689760,
+      "calls": 626,
+      "mac_total": 35391919,
+      "win_total": 11297841,
+      "unsplit_total": 3572163
+    },
+    {
+      "day": "2026-08-08",
+      "total": 42856660,
+      "calls": 574,
+      "mac_total": 39282417,
+      "win_total": 3574243,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-08-10",
+      "total": 37499598,
+      "calls": 502,
+      "mac_total": 33449443,
+      "win_total": 4050155,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-08-11",
+      "total": 31260965,
+      "calls": 419,
+      "mac_total": 26952724,
+      "win_total": 4308241,
+      "unsplit_total": 3133523
+    },
+    {
+      "day": "2026-08-12",
+      "total": 39590767,
+      "calls": 531,
+      "mac_total": 26437318,
+      "win_total": 13153449,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-08-14",
+      "total": 42113037,
+      "calls": 564,
+      "mac_total": 27891321,
+      "win_total": 14221716,
+      "unsplit_total": 5107676
+    },
+    {
+      "day": "2026-08-15",
+      "total": 31373594,
+      "calls": 420,
+      "mac_total": 21556213,
+      "win_total": 9817381,
+      "unsplit_total": 2315612
+    },
+    {
+      "day": "2026-08-16",
+      "total": 26008713,
+      "calls": 349,
+      "mac_total": 17031099,
+      "win_total": 8977614,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-08-17",
+      "total": 46741692,
+      "calls": 626,
+      "mac_total": 31078420,
+      "win_total": 15663272,
+      "unsplit_total": 4545928
+    },
+    {
+      "day": "2026-08-19",
+      "total": 43864719,
+      "calls": 588,
+      "mac_total": 26533960,
+      "win_total": 17330759,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-08-20",
+      "total": 58285997,
+      "calls": 781,
+      "mac_total": 40994684,
+      "win_total": 17291313,
+      "unsplit_total": 5954016
+    },
+    {
+      "day": "2026-08-21",
+      "total": 40256288,
+      "calls": 539,
+      "mac_total": 31196329,
+      "win_total": 9059959,
+      "unsplit_total": 4488162
+    },
+    {
+      "day": "2026-08-22",
+      "total": 31528882,
+      "calls": 422,
+      "mac_total": 24802628,
+      "win_total": 6726254,
+      "unsplit_total": 2320250
+    },
+    {
+      "day": "2026-08-23",
+      "total": 37422909,
+      "calls": 501,
+      "mac_total": 25540125,
+      "win_total": 11882784,
+      "unsplit_total": 3324824
+    },
+    {
+      "day": "2026-08-24",
+      "total": 38773443,
+      "calls": 520,
+      "mac_total": 25482399,
+      "win_total": 13291044,
+      "unsplit_total": 11104712
+    },
+    {
+      "day": "2026-08-26",
+      "total": 42180561,
+      "calls": 565,
+      "mac_total": 25564584,
+      "win_total": 16615977,
+      "unsplit_total": 3398865
+    },
+    {
+      "day": "2026-08-28",
+      "total": 36204202,
+      "calls": 485,
+      "mac_total": 22147007,
+      "win_total": 14057195,
+      "unsplit_total": 7369476
+    },
+    {
+      "day": "2026-08-29",
+      "total": 39083147,
+      "calls": 524,
+      "mac_total": 19437190,
+      "win_total": 19645957,
+      "unsplit_total": 8436546
+    },
+    {
+      "day": "2026-08-30",
+      "total": 27236644,
+      "calls": 365,
+      "mac_total": 21152406,
+      "win_total": 6084238,
+      "unsplit_total": 3027559
+    },
+    {
+      "day": "2026-08-31",
+      "total": 28413496,
+      "calls": 381,
+      "mac_total": 19161936,
+      "win_total": 9251560,
+      "unsplit_total": 4601537
+    },
+    {
+      "day": "2026-09-01",
+      "total": 38829458,
+      "calls": 520,
+      "mac_total": 25176848,
+      "win_total": 13652610,
+      "unsplit_total": 3564345
+    },
+    {
+      "day": "2026-09-02",
+      "total": 48566240,
+      "calls": 651,
+      "mac_total": 32845396,
+      "win_total": 15720844,
+      "unsplit_total": 10454338
+    },
+    {
+      "day": "2026-09-03",
+      "total": 33942458,
+      "calls": 455,
+      "mac_total": 21818154,
+      "win_total": 12124304,
+      "unsplit_total": 8854625
+    },
+    {
+      "day": "2026-09-04",
+      "total": 43426112,
+      "calls": 582,
+      "mac_total": 37885750,
+      "win_total": 5540362,
+      "unsplit_total": 9197423
+    },
+    {
+      "day": "2026-09-05",
+      "total": 45447123,
+      "calls": 609,
+      "mac_total": 27117903,
+      "win_total": 18329220,
+      "unsplit_total": 7272127
+    },
+    {
+      "day": "2026-09-06",
+      "total": 45319757,
+      "calls": 607,
+      "mac_total": 28409969,
+      "win_total": 16909788,
+      "unsplit_total": 5753141
+    },
+    {
+      "day": "2026-09-07",
+      "total": 57037284,
+      "calls": 764,
+      "mac_total": 19837708,
+      "win_total": 37199576,
+      "unsplit_total": 16713312
+    },
+    {
+      "day": "2026-09-08",
+      "total": 46786929,
+      "calls": 627,
+      "mac_total": 26733363,
+      "win_total": 20053566,
+      "unsplit_total": 6079868
+    },
+    {
+      "day": "2026-09-09",
+      "total": 42748632,
+      "calls": 573,
+      "mac_total": 27631022,
+      "win_total": 15117610,
+      "unsplit_total": 12471182
+    },
+    {
+      "day": "2026-09-10",
+      "total": 44857778,
+      "calls": 601,
+      "mac_total": 31416855,
+      "win_total": 13440923,
+      "unsplit_total": 7558200
+    },
+    {
+      "day": "2026-09-11",
+      "total": 40831800,
+      "calls": 547,
+      "mac_total": 24304463,
+      "win_total": 16527337,
+      "unsplit_total": 6479973
+    },
+    {
+      "day": "2026-09-12",
+      "total": 62899207,
+      "calls": 843,
+      "mac_total": 41748548,
+      "win_total": 21150659,
+      "unsplit_total": 10758214
+    },
+    {
+      "day": "2026-09-13",
+      "total": 53301080,
+      "calls": 714,
+      "mac_total": 32807731,
+      "win_total": 20493349,
+      "unsplit_total": 8153352
+    },
+    {
+      "day": "2026-09-14",
+      "total": 33180449,
+      "calls": 445,
+      "mac_total": 24404197,
+      "win_total": 8776252,
+      "unsplit_total": 3717059
+    },
+    {
+      "day": "2026-09-15",
+      "total": 41840240,
+      "calls": 561,
+      "mac_total": 25400307,
+      "win_total": 16439933,
+      "unsplit_total": 9618191
+    },
+    {
+      "day": "2026-09-16",
+      "total": 29326188,
+      "calls": 393,
+      "mac_total": 15704060,
+      "win_total": 13622128,
+      "unsplit_total": 5335515
+    },
+    {
+      "day": "2026-09-17",
+      "total": 44518336,
+      "calls": 597,
+      "mac_total": 34885614,
+      "win_total": 9632722,
+      "unsplit_total": 3255595
+    },
+    {
+      "day": "2026-09-18",
+      "total": 44047312,
+      "calls": 590,
+      "mac_total": 32504860,
+      "win_total": 11542452,
+      "unsplit_total": 9661894
+    },
+    {
+      "day": "2026-09-19",
+      "total": 51161635,
+      "calls": 686,
+      "mac_total": 28176777,
+      "win_total": 22984858,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-09-20",
+      "total": 38678339,
+      "calls": 518,
+      "mac_total": 24003423,
+      "win_total": 14674916,
+      "unsplit_total": 5822354
+    },
+    {
+      "day": "2026-09-21",
+      "total": 42777235,
+      "calls": 573,
+      "mac_total": 24897210,
+      "win_total": 17880025,
+      "unsplit_total": 7329276
+    },
+    {
+      "day": "2026-09-22",
+      "total": 40587383,
+      "calls": 544,
+      "mac_total": 23478960,
+      "win_total": 17108423,
+      "unsplit_total": 6800964
+    },
+    {
+      "day": "2026-09-23",
+      "total": 40973076,
+      "calls": 549,
+      "mac_total": 27901778,
+      "win_total": 13071298,
+      "unsplit_total": 5610174
+    },
+    {
+      "day": "2026-09-24",
+      "total": 39873334,
+      "calls": 534,
+      "mac_total": 26758987,
+      "win_total": 13114347,
+      "unsplit_total": 6963111
+    },
+    {
+      "day": "2026-09-25",
+      "total": 38243995,
+      "calls": 512,
+      "mac_total": 23363307,
+      "win_total": 14880688,
+      "unsplit_total": 6601964
+    },
+    {
+      "day": "2026-09-26",
+      "total": 52236779,
+      "calls": 700,
+      "mac_total": 38518311,
+      "win_total": 13718468,
+      "unsplit_total": 5010256
+    },
+    {
+      "day": "2026-09-27",
+      "total": 46468161,
+      "calls": 623,
+      "mac_total": 27332102,
+      "win_total": 19136059,
+      "unsplit_total": 8148101
+    },
+    {
+      "day": "2026-09-28",
+      "total": 34098875,
+      "calls": 457,
+      "mac_total": 23344249,
+      "win_total": 10754626,
+      "unsplit_total": 5305172
+    },
+    {
+      "day": "2026-09-29",
+      "total": 33965468,
+      "calls": 455,
+      "mac_total": 20375091,
+      "win_total": 13590377,
+      "unsplit_total": 5329813
+    },
+    {
+      "day": "2026-09-30",
+      "total": 54431171,
+      "calls": 729,
+      "mac_total": 32150710,
+      "win_total": 22280461,
+      "unsplit_total": 20104443
+    },
+    {
+      "day": "2026-10-01",
+      "total": 59043481,
+      "calls": 791,
+      "mac_total": 35766611,
+      "win_total": 23276870,
+      "unsplit_total": 9402302
+    },
+    {
+      "day": "2026-10-02",
+      "total": 49935332,
+      "calls": 669,
+      "mac_total": 33259861,
+      "win_total": 16675471,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-10-03",
+      "total": 50170867,
+      "calls": 672,
+      "mac_total": 30272041,
+      "win_total": 19898826,
+      "unsplit_total": 10551151
+    },
+    {
+      "day": "2026-10-04",
+      "total": 65399517,
+      "calls": 876,
+      "mac_total": 48889688,
+      "win_total": 16509829,
+      "unsplit_total": 17914953
+    },
+    {
+      "day": "2026-10-05",
+      "total": 48389912,
+      "calls": 648,
+      "mac_total": 27734582,
+      "win_total": 20655330,
+      "unsplit_total": 10152938
+    },
+    {
+      "day": "2026-10-06",
+      "total": 58564908,
+      "calls": 785,
+      "mac_total": 35106598,
+      "win_total": 23458310,
+      "unsplit_total": 9937874
+    },
+    {
+      "day": "2026-10-07",
+      "total": 45407540,
+      "calls": 608,
+      "mac_total": 22816318,
+      "win_total": 22591222,
+      "unsplit_total": 12765135
+    },
+    {
+      "day": "2026-10-08",
+      "total": 66415460,
+      "calls": 890,
+      "mac_total": 30728644,
+      "win_total": 35686816,
+      "unsplit_total": 15539940
+    },
+    {
+      "day": "2026-10-09",
+      "total": 60489403,
+      "calls": 811,
+      "mac_total": 34709345,
+      "win_total": 25780058,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-10-10",
+      "total": 49588888,
+      "calls": 664,
+      "mac_total": 20674891,
+      "win_total": 28913997,
+      "unsplit_total": 12533908
+    },
+    {
+      "day": "2026-10-11",
+      "total": 45330358,
+      "calls": 607,
+      "mac_total": 28946646,
+      "win_total": 16383712,
+      "unsplit_total": 7405936
+    },
+    {
+      "day": "2026-10-12",
+      "total": 72613903,
+      "calls": 973,
+      "mac_total": 43325272,
+      "win_total": 29288631,
+      "unsplit_total": 20147114
+    },
+    {
+      "day": "2026-10-13",
+      "total": 50383018,
+      "calls": 675,
+      "mac_total": 21883363,
+      "win_total": 28499655,
+      "unsplit_total": 11339514
+    },
+    {
+      "day": "2026-10-14",
+      "total": 44259803,
+      "calls": 593,
+      "mac_total": 15888867,
+      "win_total": 28370936,
+      "unsplit_total": 12198376
+    },
+    {
+      "day": "2026-10-15",
+      "total": 71086917,
+      "calls": 953,
+      "mac_total": 44848677,
+      "win_total": 26238240,
+      "unsplit_total": 13086600
+    },
+    {
+      "day": "2026-10-16",
+      "total": 52652771,
+      "calls": 706,
+      "mac_total": 30780174,
+      "win_total": 21872597,
+      "unsplit_total": 8577790
+    },
+    {
+      "day": "2026-10-17",
+      "total": 56175143,
+      "calls": 753,
+      "mac_total": 33139063,
+      "win_total": 23036080,
+      "unsplit_total": 4749588
+    },
+    {
+      "day": "2026-10-18",
+      "total": 70281062,
+      "calls": 942,
+      "mac_total": 33424133,
+      "win_total": 36856929,
+      "unsplit_total": 15018333
+    },
+    {
+      "day": "2026-10-19",
+      "total": 77894547,
+      "calls": 1044,
+      "mac_total": 41598634,
+      "win_total": 36295913,
+      "unsplit_total": 16869918
+    },
+    {
+      "day": "2026-10-20",
+      "total": 53281267,
+      "calls": 714,
+      "mac_total": 29143977,
+      "win_total": 24137290,
+      "unsplit_total": 4993766
+    },
+    {
+      "day": "2026-10-21",
+      "total": 76564357,
+      "calls": 1026,
+      "mac_total": 42826878,
+      "win_total": 33737479,
+      "unsplit_total": 8419591
+    },
+    {
+      "day": "2026-10-22",
+      "total": 68267638,
+      "calls": 915,
+      "mac_total": 44935282,
+      "win_total": 23332356,
+      "unsplit_total": 4873202
+    },
+    {
+      "day": "2026-10-23",
+      "total": 75324917,
+      "calls": 1009,
+      "mac_total": 41889203,
+      "win_total": 33435714,
+      "unsplit_total": 7215771
+    },
+    {
+      "day": "2026-10-24",
+      "total": 34495477,
+      "calls": 462,
+      "mac_total": 24868331,
+      "win_total": 9627146,
+      "unsplit_total": 2852718
+    },
+    {
+      "day": "2026-10-25",
+      "total": 41562565,
+      "calls": 557,
+      "mac_total": 27922965,
+      "win_total": 13639600,
+      "unsplit_total": 7843671
+    },
+    {
+      "day": "2026-10-26",
+      "total": 61974475,
+      "calls": 830,
+      "mac_total": 29574417,
+      "win_total": 32400058,
+      "unsplit_total": 18217040
+    },
+    {
+      "day": "2026-10-27",
+      "total": 100159021,
+      "calls": 1342,
+      "mac_total": 53247370,
+      "win_total": 46911651,
+      "unsplit_total": 18645504
+    },
+    {
+      "day": "2026-10-28",
+      "total": 57643887,
+      "calls": 772,
+      "mac_total": 31810147,
+      "win_total": 25833740,
+      "unsplit_total": 11705535
+    },
+    {
+      "day": "2026-10-29",
+      "total": 47671124,
+      "calls": 639,
+      "mac_total": 27557432,
+      "win_total": 20113692,
+      "unsplit_total": 9322254
+    },
+    {
+      "day": "2026-10-30",
+      "total": 72756872,
+      "calls": 975,
+      "mac_total": 44437385,
+      "win_total": 28319487,
+      "unsplit_total": 16406345
+    },
+    {
+      "day": "2026-10-31",
+      "total": 73703355,
+      "calls": 988,
+      "mac_total": 35548852,
+      "win_total": 38154503,
+      "unsplit_total": 14828818
+    },
+    {
+      "day": "2026-11-01",
+      "total": 42520839,
+      "calls": 570,
+      "mac_total": 22643864,
+      "win_total": 19876975,
+      "unsplit_total": 4841661
+    },
+    {
+      "day": "2026-11-02",
+      "total": 72250426,
+      "calls": 968,
+      "mac_total": 52185910,
+      "win_total": 20064516,
+      "unsplit_total": 7166027
+    },
+    {
+      "day": "2026-11-03",
+      "total": 69004427,
+      "calls": 925,
+      "mac_total": 43836106,
+      "win_total": 25168321,
+      "unsplit_total": 10984922
+    },
+    {
+      "day": "2026-11-04",
+      "total": 84710144,
+      "calls": 1135,
+      "mac_total": 52319142,
+      "win_total": 32391002,
+      "unsplit_total": 21797812
+    },
+    {
+      "day": "2026-11-05",
+      "total": 71351062,
+      "calls": 956,
+      "mac_total": 41592891,
+      "win_total": 29758171,
+      "unsplit_total": 13297336
+    },
+    {
+      "day": "2026-11-06",
+      "total": 72743208,
+      "calls": 975,
+      "mac_total": 33805514,
+      "win_total": 38937694,
+      "unsplit_total": 12339457
+    },
+    {
+      "day": "2026-11-07",
+      "total": 83492444,
+      "calls": 1119,
+      "mac_total": 50007040,
+      "win_total": 33485404,
+      "unsplit_total": 24213461
+    },
+    {
+      "day": "2026-11-08",
+      "total": 61565338,
+      "calls": 825,
+      "mac_total": 44971102,
+      "win_total": 16594236,
+      "unsplit_total": 5860278
+    },
+    {
+      "day": "2026-11-09",
+      "total": 81316340,
+      "calls": 1090,
+      "mac_total": 51371944,
+      "win_total": 29944396,
+      "unsplit_total": 15384585
+    },
+    {
+      "day": "2026-11-10",
+      "total": 58118123,
+      "calls": 779,
+      "mac_total": 36339868,
+      "win_total": 21778255,
+      "unsplit_total": 9625721
+    },
+    {
+      "day": "2026-11-11",
+      "total": 73645919,
+      "calls": 987,
+      "mac_total": 65929203,
+      "win_total": 7716716,
+      "unsplit_total": 11392412
+    },
+    {
+      "day": "2026-11-12",
+      "total": 57752795,
+      "calls": 774,
+      "mac_total": 34105899,
+      "win_total": 23646896,
+      "unsplit_total": 9260776
+    },
+    {
+      "day": "2026-11-13",
+      "total": 119433756,
+      "calls": 1600,
+      "mac_total": 79503471,
+      "win_total": 39930285,
+      "unsplit_total": 23586375
+    },
+    {
+      "day": "2026-11-14",
+      "total": 58125193,
+      "calls": 779,
+      "mac_total": 44119609,
+      "win_total": 14005584,
+      "unsplit_total": 12525233
+    },
+    {
+      "day": "2026-11-15",
+      "total": 80662272,
+      "calls": 1081,
+      "mac_total": 45955292,
+      "win_total": 34706980,
+      "unsplit_total": 18723217
+    },
+    {
+      "day": "2026-11-16",
+      "total": 76591073,
+      "calls": 1026,
+      "mac_total": 39608550,
+      "win_total": 36982523,
+      "unsplit_total": 16352603
+    },
+    {
+      "day": "2026-11-17",
+      "total": 61022593,
+      "calls": 818,
+      "mac_total": 40444787,
+      "win_total": 20577806,
+      "unsplit_total": 11749736
+    },
+    {
+      "day": "2026-11-18",
+      "total": 64385373,
+      "calls": 863,
+      "mac_total": 41396085,
+      "win_total": 22989288,
+      "unsplit_total": 5657072
+    },
+    {
+      "day": "2026-11-19",
+      "total": 276126999,
+      "calls": 3700,
+      "mac_total": 135353416,
+      "win_total": 140773583,
+      "unsplit_total": 56462105
+    },
+    {
+      "day": "2026-11-20",
+      "total": 99245388,
+      "calls": 1330,
+      "mac_total": 63383296,
+      "win_total": 35862092,
+      "unsplit_total": 16634692
+    },
+    {
+      "day": "2026-11-21",
+      "total": 65585750,
+      "calls": 879,
+      "mac_total": 37764195,
+      "win_total": 27821555,
+      "unsplit_total": 0
+    },
+    {
+      "day": "2026-11-22",
+      "total": 84925041,
+      "calls": 1138,
+      "mac_total": 50936626,
+      "win_total": 33988415,
+      "unsplit_total": 15127382
+    },
+    {
+      "day": "2026-11-23",
+      "total": 80287111,
+      "calls": 1076,
+      "mac_total": 20542551,
+      "win_total": 59744560,
+      "unsplit_total": 23951136
+    },
+    {
+      "day": "2026-11-24",
+      "total": 84681118,
+      "calls": 1135,
+      "mac_total": 48596330,
+      "win_total": 36084788,
+      "unsplit_total": 12087895
+    },
+    {
+      "day": "2026-11-25",
+      "total": 69273301,
+      "calls": 928,
+      "mac_total": 37368660,
+      "win_total": 31904641,
+      "unsplit_total": 15373636
+    },
+    {
+      "day": "2026-11-26",
+      "total": 96970022,
+      "calls": 1299,
+      "mac_total": 58237462,
+      "win_total": 38732560,
+      "unsplit_total": 15397282
+    },
+    {
+      "day": "2026-11-27",
+      "total": 68194693,
+      "calls": 914,
+      "mac_total": 44809839,
+      "win_total": 23384854,
+      "unsplit_total": 13383841
+    },
+    {
+      "day": "2026-11-28",
+      "total": 72881405,
+      "calls": 977,
+      "mac_total": 39570812,
+      "win_total": 33310593,
+      "unsplit_total": 13453617
+    },
+    {
+      "day": "2026-11-29",
+      "total": 70804359,
+      "calls": 949,
+      "mac_total": 38279466,
+      "win_total": 32524893,
+      "unsplit_total": 7849817
+    },
+    {
+      "day": "2026-11-30",
+      "total": 97668440,
+      "calls": 1309,
+      "mac_total": 52442419,
+      "win_total": 45226021,
+      "unsplit_total": 9767116
+    },
+    {
+      "day": "2026-12-01",
+      "total": 49259284,
+      "calls": 660,
+      "mac_total": 28364573,
+      "win_total": 20894711,
+      "unsplit_total": 10032445
+    },
+    {
+      "day": "2026-12-02",
+      "total": 67586384,
+      "calls": 906,
+      "mac_total": 39569608,
+      "win_total": 28016776,
+      "unsplit_total": 16632594
+    },
+    {
+      "day": "2026-12-03",
+      "total": 56194366,
+      "calls": 753,
+      "mac_total": 30848632,
+      "win_total": 25345734,
+      "unsplit_total": 11498850
+    },
+    {
+      "day": "2026-12-04",
+      "total": 82531629,
+      "calls": 1106,
+      "mac_total": 40854902,
+      "win_total": 41676727,
+      "unsplit_total": 9642597
+    },
+    {
+      "day": "2026-12-05",
+      "total": 51689208,
+      "calls": 693,
+      "mac_total": 24439931,
+      "win_total": 27249277,
+      "unsplit_total": 13561233
+    },
+    {
+      "day": "2026-12-06",
+      "total": 82252356,
+      "calls": 1102,
+      "mac_total": 29848306,
+      "win_total": 52404050,
+      "unsplit_total": 22806288
+    },
+    {
+      "day": "2026-12-07",
+      "total": 62202311,
+      "calls": 834,
+      "mac_total": 31236678,
+      "win_total": 30965633,
+      "unsplit_total": 12075135
+    },
+    {
+      "day": "2026-12-08",
+      "total": 63165307,
+      "calls": 846,
+      "mac_total": 48327149,
+      "win_total": 14838158,
+      "unsplit_total": 16885950
+    },
+    {
+      "day": "2026-12-09",
+      "total": 59017443,
+      "calls": 791,
+      "mac_total": 22066027,
+      "win_total": 36951416,
+      "unsplit_total": 17072159
+    },
+    {
+      "day": "2026-12-10",
+      "total": 88438218,
+      "calls": 1185,
+      "mac_total": 49851067,
+      "win_total": 38587151,
+      "unsplit_total": 17786046
+    },
+    {
+      "day": "2026-12-11",
+      "total": 61004984,
+      "calls": 817,
+      "mac_total": 27886292,
+      "win_total": 33118692,
+      "unsplit_total": 13373484
+    },
+    {
+      "day": "2026-12-12",
+      "total": 89101407,
+      "calls": 1194,
+      "mac_total": 45912539,
+      "win_total": 43188868,
+      "unsplit_total": 16916940
+    },
+    {
+      "day": "2026-12-13",
+      "total": 80122801,
+      "calls": 1074,
+      "mac_total": 50859564,
+      "win_total": 29263237,
+      "unsplit_total": 19795627
+    },
+    {
+      "day": "2026-12-14",
+      "total": 87697778,
+      "calls": 1175,
+      "mac_total": 59118982,
+      "win_total": 28578796,
+      "unsplit_total": 11078204
+    },
+    {
+      "day": "2026-12-15",
+      "total": 66377102,
+      "calls": 889,
+      "mac_total": 41200998,
+      "win_total": 25176104,
+      "unsplit_total": 14255711
+    },
+    {
+      "day": "2026-12-16",
+      "total": 66300364,
+      "calls": 888,
+      "mac_total": 36789574,
+      "win_total": 29510790,
+      "unsplit_total": 13447472
+    },
+    {
+      "day": "2026-12-17",
+      "total": 61784972,
+      "calls": 828,
+      "mac_total": 33712899,
+      "win_total": 28072073,
+      "unsplit_total": 7938641
+    },
+    {
+      "day": "2026-12-18",
+      "total": 78514128,
+      "calls": 1052,
+      "mac_total": 42934523,
+      "win_total": 35579605,
+      "unsplit_total": 19787571
+    },
+    {
+      "day": "2026-12-19",
+      "total": 80210345,
+      "calls": 1075,
+      "mac_total": 61091899,
+      "win_total": 19118446,
+      "unsplit_total": 21061536
+    },
+    {
+      "day": "2026-12-20",
+      "total": 98964076,
+      "calls": 1326,
+      "mac_total": 42073654,
+      "win_total": 56890422,
+      "unsplit_total": 25613750
+    },
+    {
+      "day": "2026-12-21",
+      "total": 91440845,
+      "calls": 1225,
+      "mac_total": 46544628,
+      "win_total": 44896217,
+      "unsplit_total": 22067843
+    },
+    {
+      "day": "2026-12-22",
+      "total": 69569940,
+      "calls": 932,
+      "mac_total": 13526615,
+      "win_total": 56043325,
+      "unsplit_total": 33577449
+    },
+    {
+      "day": "2026-12-23",
+      "total": 93701606,
+      "calls": 1256,
+      "mac_total": 33587705,
+      "win_total": 60113901,
+      "unsplit_total": 29745322
+    },
+    {
+      "day": "2026-12-24",
+      "total": 69255553,
+      "calls": 928,
+      "mac_total": 41999028,
+      "win_total": 27256525,
+      "unsplit_total": 7626642
+    },
+    {
+      "day": "2026-12-25",
+      "total": 58394060,
+      "calls": 782,
+      "mac_total": 34387859,
+      "win_total": 24006201,
+      "unsplit_total": 8320950
+    },
+    {
+      "day": "2026-12-26",
+      "total": 65642712,
+      "calls": 880,
+      "mac_total": 37920343,
+      "win_total": 27722369,
+      "unsplit_total": 13557666
+    },
+    {
+      "day": "2026-12-27",
+      "total": 92395358,
+      "calls": 1238,
+      "mac_total": 51073622,
+      "win_total": 41321736,
+      "unsplit_total": 34898687
+    }
+  ],
+  "calendar": [
+    {
+      "day": "2026-01-05",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 24774638,
+      "calls": 332
+    },
+    {
+      "day": "2026-01-06",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-07",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 18864153,
+      "calls": 253
+    },
+    {
+      "day": "2026-01-08",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-09",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-10",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 23591766,
+      "calls": 316
+    },
+    {
+      "day": "2026-01-11",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-12",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-13",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 24600003,
+      "calls": 330
+    },
+    {
+      "day": "2026-01-14",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 28258595,
+      "calls": 379
+    },
+    {
+      "day": "2026-01-15",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-16",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 29656708,
+      "calls": 397
+    },
+    {
+      "day": "2026-01-17",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 33811869,
+      "calls": 453
+    },
+    {
+      "day": "2026-01-18",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 33077132,
+      "calls": 443
+    },
+    {
+      "day": "2026-01-19",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-20",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 23285967,
+      "calls": 312
+    },
+    {
+      "day": "2026-01-21",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-22",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 34011897,
+      "calls": 456
+    },
+    {
+      "day": "2026-01-23",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 25797224,
+      "calls": 346
+    },
+    {
+      "day": "2026-01-24",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 29704485,
+      "calls": 398
+    },
+    {
+      "day": "2026-01-25",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-26",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-27",
+      "month": "2026-01",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-01-28",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 20834475,
+      "calls": 279
+    },
+    {
+      "day": "2026-01-29",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 24866718,
+      "calls": 333
+    },
+    {
+      "day": "2026-01-30",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 32133031,
+      "calls": 431
+    },
+    {
+      "day": "2026-01-31",
+      "month": "2026-01",
+      "isActive": true,
+      "total": 21967053,
+      "calls": 294
+    },
+    {
+      "day": "2026-02-01",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 31334692,
+      "calls": 420
+    },
+    {
+      "day": "2026-02-02",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 31245013,
+      "calls": 419
+    },
+    {
+      "day": "2026-02-03",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-04",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 36097075,
+      "calls": 484
+    },
+    {
+      "day": "2026-02-05",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 31641239,
+      "calls": 424
+    },
+    {
+      "day": "2026-02-06",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 25298799,
+      "calls": 339
+    },
+    {
+      "day": "2026-02-07",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 25427070,
+      "calls": 341
+    },
+    {
+      "day": "2026-02-08",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-09",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 31767021,
+      "calls": 426
+    },
+    {
+      "day": "2026-02-10",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 21171774,
+      "calls": 284
+    },
+    {
+      "day": "2026-02-11",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 24135619,
+      "calls": 323
+    },
+    {
+      "day": "2026-02-12",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-13",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-14",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 24047247,
+      "calls": 322
+    },
+    {
+      "day": "2026-02-15",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 35308098,
+      "calls": 473
+    },
+    {
+      "day": "2026-02-16",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-17",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-18",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 27708087,
+      "calls": 371
+    },
+    {
+      "day": "2026-02-19",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 22739246,
+      "calls": 305
+    },
+    {
+      "day": "2026-02-20",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 29668339,
+      "calls": 398
+    },
+    {
+      "day": "2026-02-21",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 27517980,
+      "calls": 369
+    },
+    {
+      "day": "2026-02-22",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 20925309,
+      "calls": 280
+    },
+    {
+      "day": "2026-02-23",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-24",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 21645585,
+      "calls": 290
+    },
+    {
+      "day": "2026-02-25",
+      "month": "2026-02",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-02-26",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 29869267,
+      "calls": 400
+    },
+    {
+      "day": "2026-02-27",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 19728038,
+      "calls": 264
+    },
+    {
+      "day": "2026-02-28",
+      "month": "2026-02",
+      "isActive": true,
+      "total": 37922422,
+      "calls": 508
+    },
+    {
+      "day": "2026-03-01",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 42240645,
+      "calls": 566
+    },
+    {
+      "day": "2026-03-02",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 40223973,
+      "calls": 539
+    },
+    {
+      "day": "2026-03-03",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 31429223,
+      "calls": 421
+    },
+    {
+      "day": "2026-03-04",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 24600439,
+      "calls": 330
+    },
+    {
+      "day": "2026-03-05",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 33632707,
+      "calls": 451
+    },
+    {
+      "day": "2026-03-06",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 26857947,
+      "calls": 360
+    },
+    {
+      "day": "2026-03-07",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 60968666,
+      "calls": 817
+    },
+    {
+      "day": "2026-03-08",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 45473870,
+      "calls": 609
+    },
+    {
+      "day": "2026-03-09",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-10",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 32462738,
+      "calls": 435
+    },
+    {
+      "day": "2026-03-11",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 30242244,
+      "calls": 405
+    },
+    {
+      "day": "2026-03-12",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 41598594,
+      "calls": 557
+    },
+    {
+      "day": "2026-03-13",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 29009368,
+      "calls": 389
+    },
+    {
+      "day": "2026-03-14",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 52316710,
+      "calls": 701
+    },
+    {
+      "day": "2026-03-15",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 42538177,
+      "calls": 570
+    },
+    {
+      "day": "2026-03-16",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 34641844,
+      "calls": 464
+    },
+    {
+      "day": "2026-03-17",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 28522936,
+      "calls": 382
+    },
+    {
+      "day": "2026-03-18",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 39004274,
+      "calls": 523
+    },
+    {
+      "day": "2026-03-19",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 36426262,
+      "calls": 488
+    },
+    {
+      "day": "2026-03-20",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 44404395,
+      "calls": 595
+    },
+    {
+      "day": "2026-03-21",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 34921614,
+      "calls": 468
+    },
+    {
+      "day": "2026-03-22",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 37018708,
+      "calls": 496
+    },
+    {
+      "day": "2026-03-23",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-24",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 37964935,
+      "calls": 509
+    },
+    {
+      "day": "2026-03-25",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-26",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 55649413,
+      "calls": 746
+    },
+    {
+      "day": "2026-03-27",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 34896270,
+      "calls": 468
+    },
+    {
+      "day": "2026-03-28",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-29",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-30",
+      "month": "2026-03",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-03-31",
+      "month": "2026-03",
+      "isActive": true,
+      "total": 57938520,
+      "calls": 776
+    },
+    {
+      "day": "2026-04-01",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-02",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 33752166,
+      "calls": 452
+    },
+    {
+      "day": "2026-04-03",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 29411618,
+      "calls": 394
+    },
+    {
+      "day": "2026-04-04",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-05",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 33987592,
+      "calls": 455
+    },
+    {
+      "day": "2026-04-06",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 37623796,
+      "calls": 504
+    },
+    {
+      "day": "2026-04-07",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 46346357,
+      "calls": 621
+    },
+    {
+      "day": "2026-04-08",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 30581857,
+      "calls": 410
+    },
+    {
+      "day": "2026-04-09",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 38496803,
+      "calls": 516
+    },
+    {
+      "day": "2026-04-10",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 49957793,
+      "calls": 669
+    },
+    {
+      "day": "2026-04-11",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-12",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 33768959,
+      "calls": 453
+    },
+    {
+      "day": "2026-04-13",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 37420925,
+      "calls": 501
+    },
+    {
+      "day": "2026-04-14",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 28926754,
+      "calls": 388
+    },
+    {
+      "day": "2026-04-15",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 53233285,
+      "calls": 713
+    },
+    {
+      "day": "2026-04-16",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 48223898,
+      "calls": 646
+    },
+    {
+      "day": "2026-04-17",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 32350402,
+      "calls": 433
+    },
+    {
+      "day": "2026-04-18",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 33875999,
+      "calls": 454
+    },
+    {
+      "day": "2026-04-19",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-20",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 53510846,
+      "calls": 717
+    },
+    {
+      "day": "2026-04-21",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-22",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 32005569,
+      "calls": 429
+    },
+    {
+      "day": "2026-04-23",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 72197823,
+      "calls": 967
+    },
+    {
+      "day": "2026-04-24",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 32634132,
+      "calls": 437
+    },
+    {
+      "day": "2026-04-25",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-26",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 34685808,
+      "calls": 465
+    },
+    {
+      "day": "2026-04-27",
+      "month": "2026-04",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-04-28",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 53303186,
+      "calls": 714
+    },
+    {
+      "day": "2026-04-29",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 38784307,
+      "calls": 520
+    },
+    {
+      "day": "2026-04-30",
+      "month": "2026-04",
+      "isActive": true,
+      "total": 42666400,
+      "calls": 572
+    },
+    {
+      "day": "2026-05-01",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 56352283,
+      "calls": 755
+    },
+    {
+      "day": "2026-05-02",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-03",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 52414439,
+      "calls": 702
+    },
+    {
+      "day": "2026-05-04",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 33804724,
+      "calls": 453
+    },
+    {
+      "day": "2026-05-05",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 41962134,
+      "calls": 562
+    },
+    {
+      "day": "2026-05-06",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 50073648,
+      "calls": 671
+    },
+    {
+      "day": "2026-05-07",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 38800161,
+      "calls": 520
+    },
+    {
+      "day": "2026-05-08",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-09",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 31806738,
+      "calls": 426
+    },
+    {
+      "day": "2026-05-10",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 47089379,
+      "calls": 631
+    },
+    {
+      "day": "2026-05-11",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 33279793,
+      "calls": 446
+    },
+    {
+      "day": "2026-05-12",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-13",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 53084864,
+      "calls": 711
+    },
+    {
+      "day": "2026-05-14",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 47223489,
+      "calls": 633
+    },
+    {
+      "day": "2026-05-15",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 48947101,
+      "calls": 656
+    },
+    {
+      "day": "2026-05-16",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 39859516,
+      "calls": 534
+    },
+    {
+      "day": "2026-05-17",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 48200729,
+      "calls": 646
+    },
+    {
+      "day": "2026-05-18",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-19",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-20",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 38796542,
+      "calls": 520
+    },
+    {
+      "day": "2026-05-21",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-22",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 55026045,
+      "calls": 737
+    },
+    {
+      "day": "2026-05-23",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-24",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 41906913,
+      "calls": 562
+    },
+    {
+      "day": "2026-05-25",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 49803368,
+      "calls": 667
+    },
+    {
+      "day": "2026-05-26",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 38075632,
+      "calls": 510
+    },
+    {
+      "day": "2026-05-27",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 41696763,
+      "calls": 559
+    },
+    {
+      "day": "2026-05-28",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-29",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 47729797,
+      "calls": 640
+    },
+    {
+      "day": "2026-05-30",
+      "month": "2026-05",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-05-31",
+      "month": "2026-05",
+      "isActive": true,
+      "total": 39480860,
+      "calls": 529
+    },
+    {
+      "day": "2026-06-01",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-02",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 24856605,
+      "calls": 333
+    },
+    {
+      "day": "2026-06-03",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 28935169,
+      "calls": 388
+    },
+    {
+      "day": "2026-06-04",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 34398318,
+      "calls": 461
+    },
+    {
+      "day": "2026-06-05",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 25070662,
+      "calls": 336
+    },
+    {
+      "day": "2026-06-06",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-07",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 26288134,
+      "calls": 352
+    },
+    {
+      "day": "2026-06-08",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-09",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 28302476,
+      "calls": 379
+    },
+    {
+      "day": "2026-06-10",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 24163111,
+      "calls": 324
+    },
+    {
+      "day": "2026-06-11",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 29850142,
+      "calls": 400
+    },
+    {
+      "day": "2026-06-12",
+      "month": "2026-06",
+      "isActive": true,
+      "total": 35084529,
+      "calls": 470
+    },
+    {
+      "day": "2026-06-13",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-14",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-15",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-16",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-17",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-18",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-19",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-20",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-21",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-22",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-23",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-24",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-25",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-26",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-27",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-28",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-29",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-06-30",
+      "month": "2026-06",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-01",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-02",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-03",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-04",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-05",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-06",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-07",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-08",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-09",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-10",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-11",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-12",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-13",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-14",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-15",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-16",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-17",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-18",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-19",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-20",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-21",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-22",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-23",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-24",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-25",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-26",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-27",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-28",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-29",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-30",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-07-31",
+      "month": "2026-07",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-01",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 53735740,
+      "calls": 720
+    },
+    {
+      "day": "2026-08-02",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 37852488,
+      "calls": 507
+    },
+    {
+      "day": "2026-08-03",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 46223422,
+      "calls": 619
+    },
+    {
+      "day": "2026-08-04",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-05",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 30256717,
+      "calls": 405
+    },
+    {
+      "day": "2026-08-06",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 32979006,
+      "calls": 442
+    },
+    {
+      "day": "2026-08-07",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 46689760,
+      "calls": 626
+    },
+    {
+      "day": "2026-08-08",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 42856660,
+      "calls": 574
+    },
+    {
+      "day": "2026-08-09",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-10",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 37499598,
+      "calls": 502
+    },
+    {
+      "day": "2026-08-11",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 31260965,
+      "calls": 419
+    },
+    {
+      "day": "2026-08-12",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 39590767,
+      "calls": 531
+    },
+    {
+      "day": "2026-08-13",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-14",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 42113037,
+      "calls": 564
+    },
+    {
+      "day": "2026-08-15",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 31373594,
+      "calls": 420
+    },
+    {
+      "day": "2026-08-16",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 26008713,
+      "calls": 349
+    },
+    {
+      "day": "2026-08-17",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 46741692,
+      "calls": 626
+    },
+    {
+      "day": "2026-08-18",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-19",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 43864719,
+      "calls": 588
+    },
+    {
+      "day": "2026-08-20",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 58285997,
+      "calls": 781
+    },
+    {
+      "day": "2026-08-21",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 40256288,
+      "calls": 539
+    },
+    {
+      "day": "2026-08-22",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 31528882,
+      "calls": 422
+    },
+    {
+      "day": "2026-08-23",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 37422909,
+      "calls": 501
+    },
+    {
+      "day": "2026-08-24",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 38773443,
+      "calls": 520
+    },
+    {
+      "day": "2026-08-25",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-26",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 42180561,
+      "calls": 565
+    },
+    {
+      "day": "2026-08-27",
+      "month": "2026-08",
+      "isActive": false,
+      "total": 0,
+      "calls": 0
+    },
+    {
+      "day": "2026-08-28",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 36204202,
+      "calls": 485
+    },
+    {
+      "day": "2026-08-29",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 39083147,
+      "calls": 524
+    },
+    {
+      "day": "2026-08-30",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 27236644,
+      "calls": 365
+    },
+    {
+      "day": "2026-08-31",
+      "month": "2026-08",
+      "isActive": true,
+      "total": 28413496,
+      "calls": 381
+    },
+    {
+      "day": "2026-09-01",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 38829458,
+      "calls": 520
+    },
+    {
+      "day": "2026-09-02",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 48566240,
+      "calls": 651
+    },
+    {
+      "day": "2026-09-03",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 33942458,
+      "calls": 455
+    },
+    {
+      "day": "2026-09-04",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 43426112,
+      "calls": 582
+    },
+    {
+      "day": "2026-09-05",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 45447123,
+      "calls": 609
+    },
+    {
+      "day": "2026-09-06",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 45319757,
+      "calls": 607
+    },
+    {
+      "day": "2026-09-07",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 57037284,
+      "calls": 764
+    },
+    {
+      "day": "2026-09-08",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 46786929,
+      "calls": 627
+    },
+    {
+      "day": "2026-09-09",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 42748632,
+      "calls": 573
+    },
+    {
+      "day": "2026-09-10",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 44857778,
+      "calls": 601
+    },
+    {
+      "day": "2026-09-11",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 40831800,
+      "calls": 547
+    },
+    {
+      "day": "2026-09-12",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 62899207,
+      "calls": 843
+    },
+    {
+      "day": "2026-09-13",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 53301080,
+      "calls": 714
+    },
+    {
+      "day": "2026-09-14",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 33180449,
+      "calls": 445
+    },
+    {
+      "day": "2026-09-15",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 41840240,
+      "calls": 561
+    },
+    {
+      "day": "2026-09-16",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 29326188,
+      "calls": 393
+    },
+    {
+      "day": "2026-09-17",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 44518336,
+      "calls": 597
+    },
+    {
+      "day": "2026-09-18",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 44047312,
+      "calls": 590
+    },
+    {
+      "day": "2026-09-19",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 51161635,
+      "calls": 686
+    },
+    {
+      "day": "2026-09-20",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 38678339,
+      "calls": 518
+    },
+    {
+      "day": "2026-09-21",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 42777235,
+      "calls": 573
+    },
+    {
+      "day": "2026-09-22",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 40587383,
+      "calls": 544
+    },
+    {
+      "day": "2026-09-23",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 40973076,
+      "calls": 549
+    },
+    {
+      "day": "2026-09-24",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 39873334,
+      "calls": 534
+    },
+    {
+      "day": "2026-09-25",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 38243995,
+      "calls": 512
+    },
+    {
+      "day": "2026-09-26",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 52236779,
+      "calls": 700
+    },
+    {
+      "day": "2026-09-27",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 46468161,
+      "calls": 623
+    },
+    {
+      "day": "2026-09-28",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 34098875,
+      "calls": 457
+    },
+    {
+      "day": "2026-09-29",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 33965468,
+      "calls": 455
+    },
+    {
+      "day": "2026-09-30",
+      "month": "2026-09",
+      "isActive": true,
+      "total": 54431171,
+      "calls": 729
+    },
+    {
+      "day": "2026-10-01",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 59043481,
+      "calls": 791
+    },
+    {
+      "day": "2026-10-02",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 49935332,
+      "calls": 669
+    },
+    {
+      "day": "2026-10-03",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 50170867,
+      "calls": 672
+    },
+    {
+      "day": "2026-10-04",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 65399517,
+      "calls": 876
+    },
+    {
+      "day": "2026-10-05",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 48389912,
+      "calls": 648
+    },
+    {
+      "day": "2026-10-06",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 58564908,
+      "calls": 785
+    },
+    {
+      "day": "2026-10-07",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 45407540,
+      "calls": 608
+    },
+    {
+      "day": "2026-10-08",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 66415460,
+      "calls": 890
+    },
+    {
+      "day": "2026-10-09",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 60489403,
+      "calls": 811
+    },
+    {
+      "day": "2026-10-10",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 49588888,
+      "calls": 664
+    },
+    {
+      "day": "2026-10-11",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 45330358,
+      "calls": 607
+    },
+    {
+      "day": "2026-10-12",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 72613903,
+      "calls": 973
+    },
+    {
+      "day": "2026-10-13",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 50383018,
+      "calls": 675
+    },
+    {
+      "day": "2026-10-14",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 44259803,
+      "calls": 593
+    },
+    {
+      "day": "2026-10-15",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 71086917,
+      "calls": 953
+    },
+    {
+      "day": "2026-10-16",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 52652771,
+      "calls": 706
+    },
+    {
+      "day": "2026-10-17",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 56175143,
+      "calls": 753
+    },
+    {
+      "day": "2026-10-18",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 70281062,
+      "calls": 942
+    },
+    {
+      "day": "2026-10-19",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 77894547,
+      "calls": 1044
+    },
+    {
+      "day": "2026-10-20",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 53281267,
+      "calls": 714
+    },
+    {
+      "day": "2026-10-21",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 76564357,
+      "calls": 1026
+    },
+    {
+      "day": "2026-10-22",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 68267638,
+      "calls": 915
+    },
+    {
+      "day": "2026-10-23",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 75324917,
+      "calls": 1009
+    },
+    {
+      "day": "2026-10-24",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 34495477,
+      "calls": 462
+    },
+    {
+      "day": "2026-10-25",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 41562565,
+      "calls": 557
+    },
+    {
+      "day": "2026-10-26",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 61974475,
+      "calls": 830
+    },
+    {
+      "day": "2026-10-27",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 100159021,
+      "calls": 1342
+    },
+    {
+      "day": "2026-10-28",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 57643887,
+      "calls": 772
+    },
+    {
+      "day": "2026-10-29",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 47671124,
+      "calls": 639
+    },
+    {
+      "day": "2026-10-30",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 72756872,
+      "calls": 975
+    },
+    {
+      "day": "2026-10-31",
+      "month": "2026-10",
+      "isActive": true,
+      "total": 73703355,
+      "calls": 988
+    },
+    {
+      "day": "2026-11-01",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 42520839,
+      "calls": 570
+    },
+    {
+      "day": "2026-11-02",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 72250426,
+      "calls": 968
+    },
+    {
+      "day": "2026-11-03",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 69004427,
+      "calls": 925
+    },
+    {
+      "day": "2026-11-04",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 84710144,
+      "calls": 1135
+    },
+    {
+      "day": "2026-11-05",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 71351062,
+      "calls": 956
+    },
+    {
+      "day": "2026-11-06",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 72743208,
+      "calls": 975
+    },
+    {
+      "day": "2026-11-07",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 83492444,
+      "calls": 1119
+    },
+    {
+      "day": "2026-11-08",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 61565338,
+      "calls": 825
+    },
+    {
+      "day": "2026-11-09",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 81316340,
+      "calls": 1090
+    },
+    {
+      "day": "2026-11-10",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 58118123,
+      "calls": 779
+    },
+    {
+      "day": "2026-11-11",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 73645919,
+      "calls": 987
+    },
+    {
+      "day": "2026-11-12",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 57752795,
+      "calls": 774
+    },
+    {
+      "day": "2026-11-13",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 119433756,
+      "calls": 1600
+    },
+    {
+      "day": "2026-11-14",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 58125193,
+      "calls": 779
+    },
+    {
+      "day": "2026-11-15",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 80662272,
+      "calls": 1081
+    },
+    {
+      "day": "2026-11-16",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 76591073,
+      "calls": 1026
+    },
+    {
+      "day": "2026-11-17",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 61022593,
+      "calls": 818
+    },
+    {
+      "day": "2026-11-18",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 64385373,
+      "calls": 863
+    },
+    {
+      "day": "2026-11-19",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 276126999,
+      "calls": 3700
+    },
+    {
+      "day": "2026-11-20",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 99245388,
+      "calls": 1330
+    },
+    {
+      "day": "2026-11-21",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 65585750,
+      "calls": 879
+    },
+    {
+      "day": "2026-11-22",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 84925041,
+      "calls": 1138
+    },
+    {
+      "day": "2026-11-23",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 80287111,
+      "calls": 1076
+    },
+    {
+      "day": "2026-11-24",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 84681118,
+      "calls": 1135
+    },
+    {
+      "day": "2026-11-25",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 69273301,
+      "calls": 928
+    },
+    {
+      "day": "2026-11-26",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 96970022,
+      "calls": 1299
+    },
+    {
+      "day": "2026-11-27",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 68194693,
+      "calls": 914
+    },
+    {
+      "day": "2026-11-28",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 72881405,
+      "calls": 977
+    },
+    {
+      "day": "2026-11-29",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 70804359,
+      "calls": 949
+    },
+    {
+      "day": "2026-11-30",
+      "month": "2026-11",
+      "isActive": true,
+      "total": 97668440,
+      "calls": 1309
+    },
+    {
+      "day": "2026-12-01",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 49259284,
+      "calls": 660
+    },
+    {
+      "day": "2026-12-02",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 67586384,
+      "calls": 906
+    },
+    {
+      "day": "2026-12-03",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 56194366,
+      "calls": 753
+    },
+    {
+      "day": "2026-12-04",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 82531629,
+      "calls": 1106
+    },
+    {
+      "day": "2026-12-05",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 51689208,
+      "calls": 693
+    },
+    {
+      "day": "2026-12-06",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 82252356,
+      "calls": 1102
+    },
+    {
+      "day": "2026-12-07",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 62202311,
+      "calls": 834
+    },
+    {
+      "day": "2026-12-08",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 63165307,
+      "calls": 846
+    },
+    {
+      "day": "2026-12-09",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 59017443,
+      "calls": 791
+    },
+    {
+      "day": "2026-12-10",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 88438218,
+      "calls": 1185
+    },
+    {
+      "day": "2026-12-11",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 61004984,
+      "calls": 817
+    },
+    {
+      "day": "2026-12-12",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 89101407,
+      "calls": 1194
+    },
+    {
+      "day": "2026-12-13",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 80122801,
+      "calls": 1074
+    },
+    {
+      "day": "2026-12-14",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 87697778,
+      "calls": 1175
+    },
+    {
+      "day": "2026-12-15",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 66377102,
+      "calls": 889
+    },
+    {
+      "day": "2026-12-16",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 66300364,
+      "calls": 888
+    },
+    {
+      "day": "2026-12-17",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 61784972,
+      "calls": 828
+    },
+    {
+      "day": "2026-12-18",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 78514128,
+      "calls": 1052
+    },
+    {
+      "day": "2026-12-19",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 80210345,
+      "calls": 1075
+    },
+    {
+      "day": "2026-12-20",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 98964076,
+      "calls": 1326
+    },
+    {
+      "day": "2026-12-21",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 91440845,
+      "calls": 1225
+    },
+    {
+      "day": "2026-12-22",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 69569940,
+      "calls": 932
+    },
+    {
+      "day": "2026-12-23",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 93701606,
+      "calls": 1256
+    },
+    {
+      "day": "2026-12-24",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 69255553,
+      "calls": 928
+    },
+    {
+      "day": "2026-12-25",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 58394060,
+      "calls": 782
+    },
+    {
+      "day": "2026-12-26",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 65642712,
+      "calls": 880
+    },
+    {
+      "day": "2026-12-27",
+      "month": "2026-12",
+      "isActive": true,
+      "total": 92395358,
+      "calls": 1238
+    }
+  ],
+  "hours": [
+    {
+      "hour": 0,
+      "total": 616769556,
+      "calls": 8264,
+      "share_pct": 4.86
+    },
+    {
+      "hour": 1,
+      "total": 549729386,
+      "calls": 7366,
+      "share_pct": 4.33
+    },
+    {
+      "hour": 2,
+      "total": 482689217,
+      "calls": 6467,
+      "share_pct": 3.81
+    },
+    {
+      "hour": 3,
+      "total": 388832980,
+      "calls": 5210,
+      "share_pct": 3.07
+    },
+    {
+      "hour": 4,
+      "total": 294976744,
+      "calls": 3952,
+      "share_pct": 2.33
+    },
+    {
+      "hour": 5,
+      "total": 241344608,
+      "calls": 3233,
+      "share_pct": 1.9
+    },
+    {
+      "hour": 6,
+      "total": 254752642,
+      "calls": 3413,
+      "share_pct": 2.01
+    },
+    {
+      "hour": 7,
+      "total": 321792811,
+      "calls": 4311,
+      "share_pct": 2.54
+    },
+    {
+      "hour": 8,
+      "total": 415649048,
+      "calls": 5569,
+      "share_pct": 3.28
+    },
+    {
+      "hour": 9,
+      "total": 509505285,
+      "calls": 6827,
+      "share_pct": 4.02
+    },
+    {
+      "hour": 10,
+      "total": 563137420,
+      "calls": 7545,
+      "share_pct": 4.44
+    },
+    {
+      "hour": 11,
+      "total": 589953488,
+      "calls": 7905,
+      "share_pct": 4.65
+    },
+    {
+      "hour": 12,
+      "total": 536321353,
+      "calls": 7186,
+      "share_pct": 4.23
+    },
+    {
+      "hour": 13,
+      "total": 522913319,
+      "calls": 7006,
+      "share_pct": 4.12
+    },
+    {
+      "hour": 14,
+      "total": 576545454,
+      "calls": 7725,
+      "share_pct": 4.55
+    },
+    {
+      "hour": 15,
+      "total": 616769556,
+      "calls": 8264,
+      "share_pct": 4.86
+    },
+    {
+      "hour": 16,
+      "total": 643585623,
+      "calls": 8623,
+      "share_pct": 5.07
+    },
+    {
+      "hour": 17,
+      "total": 603361522,
+      "calls": 8084,
+      "share_pct": 4.76
+    },
+    {
+      "hour": 18,
+      "total": 522913319,
+      "calls": 7006,
+      "share_pct": 4.12
+    },
+    {
+      "hour": 19,
+      "total": 482689217,
+      "calls": 6467,
+      "share_pct": 3.81
+    },
+    {
+      "hour": 20,
+      "total": 536321353,
+      "calls": 7186,
+      "share_pct": 4.23
+    },
+    {
+      "hour": 21,
+      "total": 697217758,
+      "calls": 9342,
+      "share_pct": 5.5
+    },
+    {
+      "hour": 22,
+      "total": 925154346,
+      "calls": 12411,
+      "share_pct": 7.27
+    },
+    {
+      "hour": 23,
+      "total": 791073995,
+      "calls": 10600,
+      "share_pct": 6.24
+    }
+  ],
+  "sources": [
+    {
+      "id": "desktop_agent_mac",
+      "name": "桌面 Agent（Mac）",
+      "short": "Desktop Agent",
+      "platform": "mac",
+      "color": "#2563eb",
+      "total": 2952697282,
+      "calls": 40209,
+      "sessions": 1285,
+      "active_days": 213,
+      "input": 233144977,
+      "output": 32479670,
+      "cache_read": 2681167240,
+      "reasoning": 5905395,
+      "cache_hit_rate": 92.0,
+      "has_split": true,
+      "share_pct": 23.27,
+      "date_range": "2026-01-05 ~ 2026-12-26",
+      "cost": 86.4,
+      "cost_calls": 2318
+    },
+    {
+      "id": "cloud_agent_win",
+      "name": "云端 Agent（Win）",
+      "short": "Cloud Agent",
+      "platform": "win",
+      "color": "#d97706",
+      "total": 1856669613,
+      "calls": 24860,
+      "sessions": 719,
+      "active_days": 202,
+      "input": 128407270,
+      "output": 18566696,
+      "cache_read": 1705982308,
+      "reasoning": 3713339,
+      "cache_hit_rate": 93.0,
+      "has_split": true,
+      "share_pct": 14.64,
+      "date_range": "2026-01-05 ~ 2026-12-26",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "ide_agent_mac",
+      "name": "编辑器 Agent（Mac）",
+      "short": "Editor Agent",
+      "platform": "mac",
+      "color": "#7c3aed",
+      "total": 1654638448,
+      "calls": 22010,
+      "sessions": 662,
+      "active_days": 176,
+      "input": 98235885,
+      "output": 14891746,
+      "cache_read": 1539028859,
+      "reasoning": 2481958,
+      "cache_hit_rate": 94.0,
+      "has_split": true,
+      "share_pct": 13.05,
+      "date_range": "2026-01-05 ~ 2026-11-30",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "cli_agent_mac",
+      "name": "CLI Agent（Mac）",
+      "short": "CLI Agent",
+      "platform": "mac",
+      "color": "#0ea5e9",
+      "total": 1353200201,
+      "calls": 18123,
+      "sessions": 569,
+      "active_days": 165,
+      "input": 134102140,
+      "output": 10825602,
+      "cache_read": 1206919259,
+      "reasoning": 1353200,
+      "cache_hit_rate": 90.0,
+      "has_split": true,
+      "share_pct": 10.67,
+      "date_range": "2026-02-10 ~ 2026-12-27",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "workspace_agent_mac",
+      "name": "工作区 Agent（Mac）",
+      "short": "Workspace Mac",
+      "platform": "mac",
+      "color": "#c026d3",
+      "total": 1062967083,
+      "calls": 14102,
+      "sessions": 479,
+      "active_days": 224,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "reasoning": null,
+      "cache_hit_rate": null,
+      "has_split": false,
+      "share_pct": 8.38,
+      "date_range": "2026-01-05 ~ 2026-12-27",
+      "cost": null,
+      "cost_calls": 0
+    },
+    {
+      "id": "browser_agent_win",
+      "name": "浏览器 Agent（Win）",
+      "short": "Browser Agent",
+      "platform": "win",
+      "color": "#16a34a",
+      "total": 990622796,
+      "calls": 13195,
+      "sessions": 405,
+      "active_days": 165,
+      "input": 107595504,
+      "output": 11887474,
+      "cache_read": 870545444,
+      "reasoning": 594374,
+      "cache_hit_rate": 89.0,
+      "has_split": true,
+      "share_pct": 7.81,
+      "date_range": "2026-02-04 ~ 2026-12-20",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "workspace_agent_win",
+      "name": "工作区 Agent（Win）",
+      "short": "Workspace Win",
+      "platform": "win",
+      "color": "#e11d48",
+      "total": 850894454,
+      "calls": 11325,
+      "sessions": 308,
+      "active_days": 100,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "reasoning": null,
+      "cache_hit_rate": null,
+      "has_split": false,
+      "share_pct": 6.71,
+      "date_range": "2026-08-24 ~ 2026-12-27",
+      "cost": null,
+      "cost_calls": 0
+    },
+    {
+      "id": "cli_agent_win",
+      "name": "CLI Agent（Win）",
+      "short": "CLI Agent Win",
+      "platform": "win",
+      "color": "#0284c7",
+      "total": 572039291,
+      "calls": 7583,
+      "sessions": 232,
+      "active_days": 134,
+      "input": 51020184,
+      "output": 4576314,
+      "cache_read": 515870754,
+      "reasoning": 572039,
+      "cache_hit_rate": 91.0,
+      "has_split": true,
+      "share_pct": 4.51,
+      "date_range": "2026-04-02 ~ 2026-12-27",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "web_agent_mac",
+      "name": "网页 Agent（Mac）",
+      "short": "Web Agent",
+      "platform": "mac",
+      "color": "#0891b2",
+      "total": 508854442,
+      "calls": 6830,
+      "sessions": 179,
+      "active_days": 129,
+      "input": 60299251,
+      "output": 6106253,
+      "cache_read": 442194511,
+      "reasoning": 254427,
+      "cache_hit_rate": 88.0,
+      "has_split": true,
+      "share_pct": 4.01,
+      "date_range": "2026-03-15 ~ 2026-12-27",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "open_agent_mac",
+      "name": "开源 Agent（Mac）",
+      "short": "Open Agent",
+      "platform": "mac",
+      "color": "#0f766e",
+      "total": 452639763,
+      "calls": 6042,
+      "sessions": 156,
+      "active_days": 105,
+      "input": 62495067,
+      "output": 5884317,
+      "cache_read": 383898267,
+      "reasoning": 362112,
+      "cache_hit_rate": 86.0,
+      "has_split": true,
+      "share_pct": 3.57,
+      "date_range": "2026-01-05 ~ 2026-09-30",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "team_agent_win",
+      "name": "团队 Agent（Win）",
+      "short": "Team Agent",
+      "platform": "win",
+      "color": "#6366f1",
+      "total": 292768022,
+      "calls": 3918,
+      "sessions": 118,
+      "active_days": 77,
+      "input": 37496557,
+      "output": 4098752,
+      "cache_read": 250938499,
+      "reasoning": 234214,
+      "cache_hit_rate": 87.0,
+      "has_split": true,
+      "share_pct": 2.31,
+      "date_range": "2026-08-17 ~ 2026-12-27",
+      "cost": 0.0,
+      "cost_calls": 0
+    },
+    {
+      "id": "mobile_agent_mac",
+      "name": "移动端 Agent（Mac）",
+      "short": "Mobile Agent",
+      "platform": "mac",
+      "color": "#059669",
+      "total": 136008605,
+      "calls": 1765,
+      "sessions": 64,
+      "active_days": 84,
+      "input": 14805353,
+      "output": 1360086,
+      "cache_read": 119788763,
+      "reasoning": 54403,
+      "cache_hit_rate": 89.0,
+      "has_split": true,
+      "share_pct": 1.07,
+      "date_range": "2026-05-01 ~ 2026-12-24",
+      "cost": 0.0,
+      "cost_calls": 0
+    }
+  ],
+  "models": [
+    {
+      "model": "Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "family": "Claude",
+      "total": 1583843899,
+      "calls": 21261,
+      "share_pct": 12.5,
+      "cache_hit_rate": 95.0,
+      "input": 78162696,
+      "output": 15838439,
+      "cache_read": 1485091232,
+      "reasoning": 4751532,
+      "first_day": "2026-09-10",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "DeepSeek V4.1",
+      "vendor": "DeepSeek",
+      "family": "DeepSeek",
+      "total": 1292416615,
+      "calls": 17344,
+      "share_pct": 10.19,
+      "cache_hit_rate": 97.0,
+      "input": 38384773,
+      "output": 10339333,
+      "cache_read": 1241107676,
+      "reasoning": 2584833,
+      "first_day": "2026-01-06",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "GLM-5.3",
+      "vendor": "Z.ai / 智谱",
+      "family": "GLM",
+      "total": 988318588,
+      "calls": 13263,
+      "share_pct": 7.79,
+      "cache_hit_rate": 94.0,
+      "input": 58587526,
+      "output": 9883186,
+      "cache_read": 917871239,
+      "reasoning": 1976637,
+      "first_day": "2026-02-01",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "vendor": "Google",
+      "family": "Gemini",
+      "total": 937635583,
+      "calls": 12583,
+      "share_pct": 7.39,
+      "cache_hit_rate": 94.0,
+      "input": 55583037,
+      "output": 9376356,
+      "cache_read": 870800919,
+      "reasoning": 1875271,
+      "first_day": "2026-01-06",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "total": 912294081,
+      "calls": 12242,
+      "share_pct": 7.19,
+      "cache_hit_rate": 94.0,
+      "input": 53861843,
+      "output": 10035235,
+      "cache_read": 843835533,
+      "reasoning": 4561470,
+      "first_day": "2026-12-11",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "family": "Claude",
+      "total": 823598823,
+      "calls": 11052,
+      "share_pct": 6.49,
+      "cache_hit_rate": 96.0,
+      "input": 32515682,
+      "output": 7412389,
+      "cache_read": 780376357,
+      "reasoning": 3294395,
+      "first_day": "2026-12-21",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "total": 785586570,
+      "calls": 10542,
+      "share_pct": 6.19,
+      "cache_hit_rate": 95.0,
+      "input": 38729418,
+      "output": 7855866,
+      "cache_read": 735858940,
+      "reasoning": 3142346,
+      "first_day": "2026-11-17",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "Gemini Helium",
+      "vendor": "Google",
+      "family": "Gemini",
+      "total": 760245067,
+      "calls": 10202,
+      "share_pct": 5.99,
+      "cache_hit_rate": 96.0,
+      "input": 30044885,
+      "output": 6842206,
+      "cache_read": 721077241,
+      "reasoning": 2280735,
+      "first_day": "2026-12-18",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "Qwen4-Max",
+      "vendor": "Alibaba",
+      "family": "Qwen",
+      "total": 734903565,
+      "calls": 9862,
+      "share_pct": 5.79,
+      "cache_hit_rate": 93.0,
+      "input": 50877374,
+      "output": 6614132,
+      "cache_read": 675942252,
+      "reasoning": 1469807,
+      "first_day": "2026-03-01",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "Kimi K3.2",
+      "vendor": "Moonshot",
+      "family": "Kimi",
+      "total": 608196054,
+      "calls": 8161,
+      "share_pct": 4.79,
+      "cache_hit_rate": 92.0,
+      "input": 48071816,
+      "output": 6081961,
+      "cache_read": 552825885,
+      "reasoning": 1216392,
+      "first_day": "2026-10-15",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "MiniMax M4",
+      "vendor": "MiniMax",
+      "family": "MiniMax",
+      "total": 532171547,
+      "calls": 7141,
+      "share_pct": 4.2,
+      "cache_hit_rate": 90.0,
+      "input": 52578549,
+      "output": 5853887,
+      "cache_read": 473206939,
+      "reasoning": 532172,
+      "first_day": "2026-12-03",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "family": "GPT",
+      "total": 430805538,
+      "calls": 5781,
+      "share_pct": 3.4,
+      "cache_hit_rate": 93.0,
+      "input": 29734198,
+      "output": 5169666,
+      "cache_read": 395040063,
+      "reasoning": 861611,
+      "first_day": "2026-11-18",
+      "last_day": "2026-12-27"
+    },
+    {
+      "model": "DeepSeek 1214",
+      "vendor": "DeepSeek",
+      "family": "DeepSeek",
+      "total": 380122533,
+      "calls": 5101,
+      "share_pct": 3.0,
+      "cache_hit_rate": 96.0,
+      "input": 15083262,
+      "output": 2660858,
+      "cache_read": 361998290,
+      "reasoning": 380123,
+      "first_day": "2026-12-14",
+      "last_day": "2026-12-27"
+    }
+  ],
+  "platforms": {
+    "mac": {
+      "label": "Mac 端（7 源）",
+      "total": 8121005824,
+      "calls": 109081,
+      "sessions": 3394,
+      "share_pct": 64.03,
+      "detail_total": 7058038741,
+      "detail_cache_hit_rate": 91.35,
+      "sources": [
+        "Desktop Agent",
+        "Editor Agent",
+        "CLI Agent",
+        "Workspace Mac",
+        "Web Agent",
+        "Open Agent",
+        "Mobile Agent"
+      ]
+    },
+    "win": {
+      "label": "Windows 端（5 源）",
+      "total": 4562994176,
+      "calls": 60881,
+      "sessions": 1782,
+      "share_pct": 35.97,
+      "detail_total": 3712099722,
+      "detail_cache_hit_rate": 91.15,
+      "sources": [
+        "Cloud Agent",
+        "Browser Agent",
+        "Workspace Win",
+        "CLI Agent Win",
+        "Team Agent"
+      ]
+    }
+  },
+  "projects": [
+    {
+      "name": "nebula-studio",
+      "zh": "星云工作台",
+      "en": "Nebula Studio",
+      "total": 913248000,
+      "calls": 11751,
+      "sessions": 295,
+      "origin": "Desktop Agent"
+    },
+    {
+      "name": "quant-lab",
+      "zh": "量化实验室",
+      "en": "Quant Lab",
+      "total": 697620000,
+      "calls": 7945,
+      "sessions": 216,
+      "origin": "CLI Agent"
+    },
+    {
+      "name": "aurora-notes",
+      "zh": "极光笔记",
+      "en": "Aurora Notes",
+      "total": 456624000,
+      "calls": 4978,
+      "sessions": 176,
+      "origin": "Editor Agent"
+    },
+    {
+      "name": "pixel-forge",
+      "zh": "像素工坊",
+      "en": "Pixel Forge",
+      "total": 355152000,
+      "calls": 4545,
+      "sessions": 121,
+      "origin": "Desktop Agent"
+    },
+    {
+      "name": "memory-plugin",
+      "zh": "记忆插件",
+      "en": "Memory Plugin",
+      "total": 291732000,
+      "calls": 3456,
+      "sessions": 103,
+      "origin": "Editor Agent"
+    },
+    {
+      "name": "lingua-tutor",
+      "zh": "口语教练",
+      "en": "Lingua Tutor",
+      "total": 240996000,
+      "calls": 2637,
+      "sessions": 101,
+      "origin": "Web Agent"
+    },
+    {
+      "name": "travel-atlas",
+      "zh": "旅行地图",
+      "en": "Travel Atlas",
+      "total": 177576000,
+      "calls": 2210,
+      "sessions": 76,
+      "origin": "Mobile Agent"
+    },
+    {
+      "name": "home-dashboard",
+      "zh": "家庭看板",
+      "en": "Home Dashboard",
+      "total": 152208000,
+      "calls": 1779,
+      "sessions": 57,
+      "origin": "Desktop Agent"
+    },
+    {
+      "name": "podcast-studio",
+      "zh": "播客工坊",
+      "en": "Podcast Studio",
+      "total": 126840000,
+      "calls": 1384,
+      "sessions": 37,
+      "origin": "CLI Agent"
+    },
+    {
+      "name": "game-jam",
+      "zh": "独立小游戏",
+      "en": "Game Jam",
+      "total": 101472000,
+      "calls": 1230,
+      "sessions": 51,
+      "origin": "Editor Agent"
+    },
+    {
+      "name": "cli-toolkit",
+      "zh": "命令行工具箱",
+      "en": "CLI Toolkit",
+      "total": 76104000,
+      "calls": 765,
+      "sessions": 24,
+      "origin": "CLI Agent"
+    },
+    {
+      "name": "reading-list",
+      "zh": "阅读清单",
+      "en": "Reading List",
+      "total": 63420000,
+      "calls": 650,
+      "sessions": 25,
+      "origin": "Web Agent"
+    }
+  ],
+  "skills": [
+    {
+      "name": "code-review",
+      "total": 1357037450,
+      "calls": 17327,
+      "sessions": 485,
+      "topModel": "Claude Fable 5.2"
+    },
+    {
+      "name": "deep-research",
+      "total": 995160793,
+      "calls": 10454,
+      "sessions": 326,
+      "topModel": "GPT-6.2 Astra"
+    },
+    {
+      "name": "doc-writer",
+      "total": 723753304,
+      "calls": 9472,
+      "sessions": 286,
+      "topModel": "Claude Fable 5.2"
+    },
+    {
+      "name": "data-analyst",
+      "total": 497580396,
+      "calls": 6850,
+      "sessions": 192,
+      "topModel": "Gemini 4 Neon"
+    },
+    {
+      "name": "browser-task",
+      "total": 361876652,
+      "calls": 3678,
+      "sessions": 121,
+      "topModel": "GPT-6.2 Sol"
+    },
+    {
+      "name": "test-runner",
+      "total": 271407489,
+      "calls": 3443,
+      "sessions": 89,
+      "topModel": "DeepSeek V4.1"
+    },
+    {
+      "name": "refactor",
+      "total": 180938326,
+      "calls": 2107,
+      "sessions": 50,
+      "topModel": "GLM-5.3"
+    },
+    {
+      "name": "release-notes",
+      "total": 135703744,
+      "calls": 1428,
+      "sessions": 46,
+      "topModel": "Qwen4-Max"
+    }
+  ],
+  "facts": {
+    "streakDays": 122,
+    "streakStart": "2026-08-28",
+    "streakEnd": "2026-12-27",
+    "peakMonth": "2026-11",
+    "peakMonthTotal": 2455334952,
+    "peakDay": "2026-11-19",
+    "peakDayTotal": 276126999,
+    "peakDayCalls": 3700,
+    "peakHour": 22,
+    "nightSharePct": 33.83,
+    "nightCalls": 57503,
+    "costSource": "按量计费通道",
+    "costCalls": 2318,
+    "costUSD": 86.4,
+    "julyTotalAll": 0
+  }
+}

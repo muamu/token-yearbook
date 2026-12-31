@@ -1,0 +1,43 @@
+{
+ "variant": "oneshot-model-b",
+ "method": "lossless PNG full-frame diff at 960x540; picture region excludes 90px top HUD and 130px bottom bar",
+ "a_b_with_time_jump": {
+  "full": {
+   "meanAbsDiff": 9.8696,
+   "maxAbsDiff": 235,
+   "pixelsDiffOver2Pct": 54.127
+  },
+  "picture": {
+   "meanAbsDiff": 11.7186,
+   "maxAbsDiff": 235,
+   "pixelsDiffOver2Pct": 59.958
+  },
+  "chrome": {
+   "meanAbsDiff": 2.6417,
+   "maxAbsDiff": 153,
+   "pixelsDiffOver2Pct": 31.331
+  }
+ },
+ "b_c_same_time": {
+  "full": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  },
+  "picture": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  },
+  "chrome": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  }
+ },
+ "criteria": {
+  "meanAbsDiffMax": 0.5,
+  "pixelsDiffOver2PctMax": 0.1
+ },
+ "passed": false
+}

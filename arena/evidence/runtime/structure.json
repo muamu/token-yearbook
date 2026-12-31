@@ -1,0 +1,50 @@
+{
+ "iterative": {
+  "srcFiles": 20,
+  "srcLines": 36581,
+  "sceneFiles": 6,
+  "sceneLines": 25226,
+  "toolsFiles": 24,
+  "toolsLines": 4624,
+  "docsMd": 11,
+  "docsEntries": 11,
+  "stylesCssLines": 486,
+  "indexHtmlLines": 164,
+  "shaderMaterial": 97,
+  "meshConstructors": 431,
+  "hasPromptMd": false,
+  "hasVerifyTool": true
+ },
+ "oneshot-deepseek": {
+  "srcFiles": 21,
+  "srcLines": 18089,
+  "sceneFiles": 6,
+  "sceneLines": 12590,
+  "toolsFiles": 5,
+  "toolsLines": 838,
+  "docsMd": 3,
+  "docsEntries": 3,
+  "stylesCssLines": 829,
+  "indexHtmlLines": 186,
+  "shaderMaterial": 37,
+  "meshConstructors": 368,
+  "hasPromptMd": true,
+  "hasVerifyTool": true
+ },
+ "oneshot-model-b": {
+  "srcFiles": 17,
+  "srcLines": 4517,
+  "sceneFiles": 6,
+  "sceneLines": 3186,
+  "toolsFiles": 2,
+  "toolsLines": 66,
+  "docsMd": 3,
+  "docsEntries": 3,
+  "stylesCssLines": 10,
+  "indexHtmlLines": 64,
+  "shaderMaterial": 5,
+  "meshConstructors": 200,
+  "hasPromptMd": true,
+  "hasVerifyTool": true
+ }
+}

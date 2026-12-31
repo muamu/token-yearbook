@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050912" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050912'/%3E%3Cpath d='M32 8 54 32 32 56 10 32Z' fill='none' stroke='%23ffbe5c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%2359e3ff'/%3E%3C/svg%3E" />
+  <title>Token Yearbook 2026 · 3D Film</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+</head>
+<body>
+  <main id="viewport">
+    <section id="stage" aria-label="Token Yearbook 2026 interactive 3D film">
+      <canvas id="webgl" width="1920" height="1080"></canvas>
+      <div class="vignette"></div>
+      <div id="grain"></div>
+
+      <div id="hud">
+        <header id="topbar">
+          <div class="brand"><span class="brand-mark">◈</span><div><strong>TOKEN YEARBOOK</strong><small>2026 · A YEAR IN COMPUTE</small></div></div>
+          <div class="top-actions">
+            <button id="voice" class="chip active" title="语音旁白 (V)">VO</button>
+            <button id="bgm" class="chip active" title="背景音乐与音效 (B)">BGM</button>
+            <button id="lang" class="chip" title="切换语言 (L)">EN</button>
+            <button id="currency" class="chip" title="切换币种 (C)">$ USD</button>
+            <span class="divider"></span>
+            <button id="prev" class="icon" title="上一章">‹</button>
+            <button id="play" class="icon play" title="播放 / 暂停 (Space)">Ⅱ</button>
+            <button id="next" class="icon" title="下一章">›</button>
+          </div>
+        </header>
+
+        <div id="chapter-label">01  破壁点火</div>
+        <div id="subtitle" role="status" aria-live="polite"></div>
+
+        <footer id="progress">
+          <div class="progress-meta"><span id="time">00:00 / 01:34</span><span>94.85s · 3D FILM</span></div>
+          <div class="progress-track" id="progress">
+            <div id="progress-fill"></div><div id="progress-thumb"></div>
+            <div class="chapter-ticks"><i style="left:18.19%"></i><i style="left:32.00%"></i><i style="left:53.14%"></i><i style="left:70.90%"></i><i style="left:83.71%"></i></div>
+          </div>
+        </footer>
+      </div>
+
+      <button id="unlock"><span class="sound-wave"><i></i><i></i><i></i><i></i></span><span><strong>点击任意位置开启声音</strong><small>CLICK ANYWHERE OR PRESS ANY KEY · UNLOCKS SCORE &amp; NARRATION</small></span></button>
+
+      <section id="gallery" aria-label="年度海报">
+        <div class="gallery-head"><span>ARCHIVE / 2026</span><h2 id="gallery-year">2026 年度档案</h2><p id="gallery-sub">两张海报，留存这一年的算力轨迹</p></div>
+        <div class="poster-grid">
+          <article class="poster-card"><div class="poster-wrap"><canvas id="preview-ledger" width="360" height="495"></canvas></div><div class="poster-info"><h3 id="ledger-title">Ledger</h3><button id="download-ledger" class="download">下载 PNG <span>↓</span></button></div></article>
+          <article class="poster-card"><div class="poster-wrap"><canvas id="preview-starmap" width="360" height="495"></canvas></div><div class="poster-info"><h3 id="starmap-title">Star Map</h3><button id="download-starmap" class="download">下载 PNG <span>↓</span></button></div></article>
+        </div>
+        <button id="replay" class="replay">↻ <span>重新播放</span></button>
+      </section>
+
+      <aside id="puzzle"><div class="reticle"><i></i><i></i><b></b></div><p id="puzzle-text">校准引力准星</p><button id="puzzle-solve">自动穿越 <kbd>Enter</kbd></button></aside>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

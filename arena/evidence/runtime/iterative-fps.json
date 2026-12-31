@@ -1,0 +1,30 @@
+{
+ "variant": "iterative",
+ "method": "rAF count over 1.5s per chapter, serial run",
+ "rows": [
+  {
+   "chapter": "prologue",
+   "fps": 60.74
+  },
+  {
+   "chapter": "blackhole",
+   "fps": 60.4
+  },
+  {
+   "chapter": "galaxy",
+   "fps": 60.47
+  },
+  {
+   "chapter": "ocean",
+   "fps": 59.85
+  },
+  {
+   "chapter": "clockwork",
+   "fps": 60.28
+  },
+  {
+   "chapter": "agi",
+   "fps": 60.82
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "variant": "oneshot-model-b",
+ "method": "rAF count over 1.5s per chapter, serial run",
+ "rows": [
+  {
+   "chapter": "prologue",
+   "fps": 60.03
+  },
+  {
+   "chapter": "blackhole",
+   "fps": 61.24
+  },
+  {
+   "chapter": "galaxy",
+   "fps": 61.24
+  },
+  {
+   "chapter": "ocean",
+   "fps": 61.19
+  },
+  {
+   "chapter": "clockwork",
+   "fps": 61.26
+  },
+  {
+   "chapter": "agi",
+   "fps": 59.53
+  }
+ ]
+}

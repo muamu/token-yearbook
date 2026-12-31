@@ -1,0 +1,109 @@
+{
+ "oneshot-model-b": {
+  "sessions": [
+   "1d3f3341-ed20-44dc-9de5-dfbcb36a129e.jsonl",
+   "522c20eb-e02a-4348-ab94-ed2bc1b9adb9.jsonl"
+  ],
+  "sessionCount": 2,
+  "models": {
+   "step-canvas-internal": 194,
+   "Hy4.1 flash": 11
+  },
+  "apiCalls": 205,
+  "finishReasons": {
+   "tool_calls": 203,
+   "stop": 2
+  },
+  "truncatedByLength": false,
+  "tokens": {
+   "prompt": 36078365,
+   "completion": 60302,
+   "reasoning": 16314,
+   "cached": 0
+  },
+  "maxPromptTokens": 242978,
+  "toolCalls": {
+   "Bash": 96,
+   "Edit": 43,
+   "Read": 21,
+   "ViewImage": 19,
+   "Write": 18,
+   "TaskUpdate": 8,
+   "Grep": 8,
+   "TaskOutput": 5
+  },
+  "startedAt": "2026-12-26T21:57:40.733000+00:00",
+  "endedAt": "2026-12-27T09:16:19.717000+00:00",
+  "wallClockSeconds": 40719.0
+ },
+ "oneshot-deepseek": {
+  "sessions": [
+   "7c0c1d98-941a-4a20-aa5c-c6e5be3fc36a.jsonl",
+   "993f0a51-de59-4422-be0d-1cd57cca31a8.jsonl",
+   "9fcbf9f4-c241-4d20-90c2-1c6e08651d11.jsonl"
+  ],
+  "sessionCount": 3,
+  "models": {
+   "DeepSeek-V4.1-Flash": 266,
+   "Hy4.1 flash": 16
+  },
+  "apiCalls": 282,
+  "finishReasons": {
+   "tool_calls": 278,
+   "stop": 4
+  },
+  "truncatedByLength": false,
+  "tokens": {
+   "prompt": 43487289,
+   "completion": 296373,
+   "reasoning": 119761,
+   "cached": 0
+  },
+  "maxPromptTokens": 285875,
+  "toolCalls": {
+   "Bash": 186,
+   "ViewImage": 128,
+   "Write": 30,
+   "Edit": 20,
+   "Read": 15,
+   "TaskUpdate": 14,
+   "Agent": 8,
+   "TaskCreate": 7
+  },
+  "startedAt": "2026-12-26T21:58:06.491000+00:00",
+  "endedAt": "2026-12-27T16:05:37.076000+00:00",
+  "wallClockSeconds": 65250.6
+ },
+ "iterative": {
+  "sessions": [
+   "6c9b64bc-55af-49df-9070-098c4525477e.jsonl",
+   "ef59dd72-4a1d-49a1-898d-989aea193187.jsonl"
+  ],
+  "sessionCount": 2,
+  "models": {
+   "DeepSeek-V4.1-Flash": 26
+  },
+  "apiCalls": 26,
+  "finishReasons": {
+   "tool_calls": 25,
+   "stop": 1
+  },
+  "truncatedByLength": false,
+  "tokens": {
+   "prompt": 955647,
+   "completion": 4542,
+   "reasoning": 870,
+   "cached": 0
+  },
+  "maxPromptTokens": 40395,
+  "toolCalls": {
+   "Bash": 21,
+   "Read": 2,
+   "Write": 1,
+   "send_automation_result": 1
+  },
+  "startedAt": "2026-12-26T14:37:42.772000+00:00",
+  "endedAt": "2026-12-26T15:41:14.217000+00:00",
+  "wallClockSeconds": 3811.4
+ }
+}

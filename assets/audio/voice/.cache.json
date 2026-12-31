@@ -1,0 +1,89 @@
+{
+  "en/bh1": {
+    "hash": "1f2aac4e82a4",
+    "text": "Model spectra weave into luminous rings around gravity.",
+    "duration": 3.076,
+    "atempo": 1.119,
+    "reusedFrom": "s04",
+    "updatedAt": "2026-12-27 04:09:57"
+  },
+  "en/s07": {
+    "hash": "9cb2c177ca95",
+    "text": "Two galaxies meet, where questions and ideas collide.",
+    "duration": 3.277,
+    "atempo": 1.072,
+    "reusedFrom": "s07",
+    "updatedAt": "2026-12-27 04:09:57"
+  },
+  "en/s15": {
+    "hash": "25558d385145",
+    "text": "Gears begin to mesh and the shape of time emerges.",
+    "duration": 3.103,
+    "atempo": 1.0,
+    "reusedFrom": "s15",
+    "updatedAt": "2026-12-27 04:09:57"
+  },
+  "en/s00": {
+    "hash": "77f847688bf7",
+    "text": "What if one person's AI year became a short film?",
+    "duration": 3.251,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:06"
+  },
+  "en/s02": {
+    "hash": "9877dc36cc98",
+    "text": "Break the wall and trace this year's shape.",
+    "duration": 2.554,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:08"
+  },
+  "en/bh0": {
+    "hash": "830d845beca7",
+    "text": "Light bends in gravity as the core engine ignites.",
+    "duration": 3.112,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:10"
+  },
+  "en/gx1": {
+    "hash": "d7327e330b72",
+    "text": "Step through portals; ideas forge into creations.",
+    "duration": 3.086,
+    "atempo": 1.119,
+    "updatedAt": "2026-12-27 04:10:12"
+  },
+  "en/s11": {
+    "hash": "89d1559e4cff",
+    "text": "Ride the swell, never stopping.",
+    "duration": 1.951,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:14"
+  },
+  "en/s13": {
+    "hash": "8da6ee7aa688",
+    "text": "The day the leviathan rises, the whole sea boils.",
+    "duration": 3.481,
+    "atempo": 1.031,
+    "updatedAt": "2026-12-27 04:10:16"
+  },
+  "en/s17": {
+    "hash": "4c51b2fbdd79",
+    "text": "While the world sleeps, each mark burns bright till dawn.",
+    "duration": 3.669,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:18"
+  },
+  "en/s18": {
+    "hash": "c8c210d1d52e",
+    "text": "Through the hyper-web, the silicon era unfolds ahead.",
+    "duration": 3.266,
+    "atempo": 1.048,
+    "updatedAt": "2026-12-27 04:10:20"
+  },
+  "en/s19": {
+    "hash": "93840cf40d7a",
+    "text": "Dawn lights the monument; ledger and star map remain.",
+    "duration": 3.204,
+    "atempo": 1.0,
+    "updatedAt": "2026-12-27 04:10:22"
+  }
+}

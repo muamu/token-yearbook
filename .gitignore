@@ -1,0 +1,25 @@
+# 依赖与外部链接
+node_modules/
+
+# 系统与工具缓存
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# 本地密钥（永不提交）
+.env
+.env.*
+
+# 运行产物（体积大，可由 tools/ 重新生成）
+output/
+screenshots/
+
+# 内部协作状态
+.agent_state/
+.workbuddy-ai/
+.chat_state
+chat.jsonl
+
+# 音频生成日志
+assets/audio/*.log

@@ -1,0 +1,30 @@
+{
+ "variant": "oneshot-deepseek",
+ "method": "rAF count over 1.5s per chapter, serial run",
+ "rows": [
+  {
+   "chapter": "prologue",
+   "fps": 57.72
+  },
+  {
+   "chapter": "blackhole",
+   "fps": 60.56
+  },
+  {
+   "chapter": "galaxy",
+   "fps": 57.8
+  },
+  {
+   "chapter": "ocean",
+   "fps": 60.07
+  },
+  {
+   "chapter": "clockwork",
+   "fps": 60.48
+  },
+  {
+   "chapter": "agi",
+   "fps": 60.39
+  }
+ ]
+}

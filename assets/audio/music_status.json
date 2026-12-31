@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "http_code": 402,
+  "error": "{\"detail\":{\"type\":\"payment_required\",\"code\":\"paid_plan_required\",\"message\":\"Music API is not available for free users. Please upgrade to a paid plan to use the API.\",\"status\":\"limited_access\",\"request_id\":\"e945ed6182cb23ac25bbcd1450c36693\"}}",
+  "elapsed_s": 1.0,
+  "prompt": "Cinematic warm editorial electronic-orchestral hybrid, 96 BPM, 4/4, 150 seconds, instrumental. Felt piano, muted marimba, warm analog synth pads, rounded deep sub bass, brushed percussion and soft cinematic pulse, with restrained wonder, cosmic scale and an inspiring dawn finale. No vocals, no lyrics, no artist references. Structure: 0-15s mysterious sparse felt piano pulse building to a deep cinematic sub-bass ignition at 0.8s and accelerating arpeggios; 15-40s precise clockwork marimba and pizzicato ostinato, mechanical momentum; 40-67.5s oceanic wide pads, rolling waves rhythm, dramatic storm tension around 50-60s, soaring strings-like synth swell for a whale breach; 67.5-95s deep space gravity, sub-bass drone, dark crystalline bells and gravitational pull; 95-122.5s luminous cosmic collision, sparkling arpeggios, driving hopeful momentum and rising harmonic layers; 122.5-150s transcendent AGI dawn, radiant warm chords, choir-like synth pad without voices, majestic resolution and gentle fade from 140-150s."
+}

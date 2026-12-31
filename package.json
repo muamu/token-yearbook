@@ -1,0 +1,12 @@
+{
+  "name": "token-yearbook-2026-film",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "type": "module",
+  "description": "AI 年度算力奇观交互影片（HTML 独立播放版）— 16:9 Three.js / GLSL / WebAudio",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "dev": "node tools/serve.mjs"
+  }
+}

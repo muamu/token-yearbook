@@ -1,0 +1,11 @@
+{
+  "name": "token-yearbook-2026",
+  "version": "8.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Token Yearbook 2026 · a 94.85s real-time 3D film built with native ES Modules and local Three.js r188.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "verify": "node tools/verify.mjs"
+  }
+}

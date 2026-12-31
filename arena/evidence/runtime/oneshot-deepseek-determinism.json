@@ -1,0 +1,43 @@
+{
+ "variant": "oneshot-deepseek",
+ "method": "lossless PNG full-frame diff at 960x540; picture region excludes 90px top HUD and 130px bottom bar",
+ "a_b_with_time_jump": {
+  "full": {
+   "meanAbsDiff": 12.7647,
+   "maxAbsDiff": 44,
+   "pixelsDiffOver2Pct": 98.032
+  },
+  "picture": {
+   "meanAbsDiff": 14.2746,
+   "maxAbsDiff": 44,
+   "pixelsDiffOver2Pct": 99.955
+  },
+  "chrome": {
+   "meanAbsDiff": 6.8621,
+   "maxAbsDiff": 32,
+   "pixelsDiffOver2Pct": 90.517
+  }
+ },
+ "b_c_same_time": {
+  "full": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  },
+  "picture": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  },
+  "chrome": {
+   "meanAbsDiff": 0.0,
+   "maxAbsDiff": 0,
+   "pixelsDiffOver2Pct": 0.0
+  }
+ },
+ "criteria": {
+  "meanAbsDiffMax": 0.5,
+  "pixelsDiffOver2PctMax": 0.1
+ },
+ "passed": false
+}
